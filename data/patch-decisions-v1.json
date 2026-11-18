@@ -1,0 +1,6 @@
+{
+  "_note": "Decision Q1 (2026-09-15): VNIES co-organising / secondary-source approval is 'affiliated', not a ministry listing. homc keeps Sở HN (primary, stable) as listed.",
+  "vio-global-champion": {"A2_ministry_whitelist": ["VN-MOET-affiliated"]},
+  "veo-vietnam-economics-olympiad": {"A2_ministry_whitelist": ["VN-MOET-affiliated"]},
+  "homc": {"A2_ministry_whitelist": ["VN-MOET-affiliated", "VN-SoGD-HaNoi"]}
+}

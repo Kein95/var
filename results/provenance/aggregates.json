@@ -1,0 +1,29 @@
+{
+ "_about": "Numbers as printed in the RIVF 2026 camera-ready. tests/test_paper_numbers.py checks each against output/ and data/probe-round*/.",
+ "table_II_dataset": {
+  "n": 193,
+  "tiers": {"S": 20, "A": 69, "A-": 3, "B+": 13, "B": 19, "B-": 23, "C": 6, "C-": 16, "D": 24}
+ },
+ "table_III_anchor_auc": {
+  "A1": {"n": 104, "auc": 0.946, "private_only_rule": 0.794, "fee_only": 0.845, "without_organiser_type": 0.929, "non_federation_subset": 0.92},
+  "A2": {"n": 103, "auc": 0.918},
+  "A3": {"n": 96, "auc": 0.727, "investigative_vs_rest": 0.366}
+ },
+ "table_IV_agreement": {
+  "R1": {"kappa": {"organiser_type": 0.574, "entry_mode": 0.772, "fee_model": 1.0, "jury_published": -0.102, "results_archive": 0.205}, "tier_within_1": [70.0]},
+  "R2": {"kappa": {"organiser_type": 0.704, "entry_mode": 0.772, "fee_model": 1.0, "jury_published": null, "results_archive": 1.0}, "tier_within_1": [85.0]},
+  "R3": {
+   "raters": ["ag-gemini-3.7-flash-high", "claude-sonnet-5", "glm-5.3-flash"],
+   "kappa": {"organiser_type": 0.795, "entry_mode": 0.795, "fee_model": 0.93, "jury_published": null, "results_archive": 0.608},
+   "raw_agreement_pct": {"organiser_type": 80.0, "entry_mode": 80.0, "fee_model": 95.0, "jury_published": 100.0, "results_archive": 85.0},
+   "kappa_any_flag": 0.88,
+   "tier_kappa": 0.83,
+   "tier_within_1": [85.0, 85.0, 90.0]
+  }
+ },
+ "table_V_vietnam": {
+  "n": 53,
+  "tiers": {"S": 14, "A": 8, "B+": 7, "B": 4, "B-": 5, "C": 3, "C-": 3, "D": 9}
+ },
+ "fig_1_fmo": {"risk": 71, "popularity": 5, "tier": "D"}
+}

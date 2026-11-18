@@ -1,0 +1,77 @@
+{
+  "vanda-science": {
+    "founded_year": 2018,
+    "source_pop": "https://simcc.org/vijso/",
+    "claimed": true
+  },
+  "dr-ct": {
+    "countries_participating": 21,
+    "entrants_annual": 1905,
+    "source_pop": "https://www.competitivekids.org/blog/drct-2023/",
+    "claimed": true
+  },
+  "steam-ahead": {
+    "countries_participating": 54,
+    "founded_year": 2019,
+    "source_pop": "https://steamahead.simcc.org/",
+    "claimed": true
+  },
+  "hkimo": {
+    "countries_participating": 21,
+    "entrants_annual": 30000,
+    "source_pop": "https://www.ocecsg.com/",
+    "claimed": true
+  },
+  "timo": {
+    "countries_participating": 20,
+    "source_pop": "https://www.ocecsg.com/timo.html",
+    "claimed": true
+  },
+  "aimo": {
+    "countries_participating": 13,
+    "founded_year": 2012,
+    "source_pop": "https://www.aimo.world/aboutus",
+    "claimed": true
+  },
+  "big-bay-bei": {
+    "countries_participating": 14,
+    "source_pop": "https://www.ocecsg.com/big-bay-bei1.html",
+    "claimed": true
+  },
+  "seamo": {
+    "countries_participating": 23,
+    "founded_year": 2016,
+    "source_pop": "https://www.phiconnections.org/post/manage-your-blog-from-your-live-site",
+    "claimed": true
+  },
+  "smops": {
+    "founded_year": 1990,
+    "source_pop": "https://artofproblemsolving.com/wiki/index.php/Singapore_mathematics_competitions",
+    "claimed": false
+  },
+  "wmi": {
+    "founded_year": 2013,
+    "entrants_annual": 30000,
+    "source_pop": "https://www.wminv.org/",
+    "claimed": true
+  },
+  "wmtc": {
+    "founded_year": 2010,
+    "source_pop": "https://www.twmc.org.tw/wmtc",
+    "claimed": true
+  },
+  "imc-chiuchang": {
+    "countries_participating": 28,
+    "entrants_annual": 1000,
+    "founded_year": 2008,
+    "source_pop": "https://chiuchang.org/imc/en/about/chiuchang/",
+    "claimed": true
+  },
+  "itmc": {
+    "countries_participating": 10,
+    "entrants_annual": 600,
+    "founded_year": 2019,
+    "source_pop": "https://www.mtgphil.org/ph-mathletes-garner-impressive-itmc-medal-haul-in-bangkok/",
+    "claimed": true
+  }
+}

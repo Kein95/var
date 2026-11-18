@@ -1,0 +1,34 @@
+{
+ "imo": {
+  "countries_participating": 110,
+  "entrants_annual": 630,
+  "claimed": false,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Mathematical_Olympiad"
+ },
+ "ioi": {
+  "countries_participating": 90,
+  "entrants_annual": 350,
+  "claimed": false,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Olympiad_in_Informatics"
+ },
+ "icpc": {
+  "countries_participating": 100,
+  "entrants_annual": 50000,
+  "claimed": true,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Collegiate_Programming_Contest"
+ },
+ "apmo": {
+  "countries_participating": 38,
+  "claimed": false,
+  "source_pop": "https://www.apmo-official.org/"
+ },
+ "amc-maa": {
+  "entrants_annual": 300000,
+  "claimed": true,
+  "source_pop": "https://maa.org/student-programs/amc/"
+ },
+ "putnam": {
+  "countries_participating": 2,
+  "source_pop": "https://en.wikipedia.org/wiki/William_Lowell_Putnam_Mathematical_Competition"
+ }
+}

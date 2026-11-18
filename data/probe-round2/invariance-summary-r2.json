@@ -1,0 +1,171 @@
+{
+ "raters": [
+  "claude-opus-5",
+  "claude-sonnet-5"
+ ],
+ "n_records": 20,
+ "n_errors": {
+  "claude-opus-5": 0,
+  "claude-sonnet-5": 0
+ },
+ "kappa": {
+  "organiser_type": 0.704,
+  "entry_mode": 0.772,
+  "fee_model": 1.0,
+  "jury_published": null,
+  "results_archive": 1.0
+ },
+ "pct_agree": {
+  "organiser_type": 80.0,
+  "entry_mode": 85.0,
+  "fee_model": 100.0,
+  "jury_published": 100.0,
+  "results_archive": 100.0
+ },
+ "kappa_flags_any": 1.0,
+ "numeric": {
+  "award_rate_pct": {
+   "n_pairs_numeric": 3,
+   "pct_within_tol": 100.0,
+   "mean_abs_diff": 2.0,
+   "pairs_both_null": 17,
+   "pairs_one_null": 0
+  },
+  "countries_participating": {
+   "n_pairs_numeric": 8,
+   "pct_within_tol": 100.0,
+   "mean_abs_diff": 0.0,
+   "pairs_both_null": 11,
+   "pairs_one_null": 1
+  }
+ },
+ "tier_kappa": 0.806,
+ "tier_pairwise_pct": {
+  "claude-opus-5 vs claude-sonnet-5": {
+   "exact": 85.0,
+   "within_1": 85.0
+  }
+ },
+ "tier_vs_pipeline_pct": {
+  "claude-opus-5": {
+   "exact": 70.0,
+   "within_1": 80.0
+  },
+  "claude-sonnet-5": {
+   "exact": 75.0,
+   "within_1": 85.0
+  }
+ },
+ "per_record_tiers": {
+  "aimo": {
+   "pipeline": "C-",
+   "claude-opus-5": "B",
+   "claude-sonnet-5": "C-"
+  },
+  "apho-physics": {
+   "pipeline": "S",
+   "claude-opus-5": "S",
+   "claude-sonnet-5": "S"
+  },
+  "asmo-goa": {
+   "pipeline": "C",
+   "claude-opus-5": "C",
+   "claude-sonnet-5": "C"
+  },
+  "egmo": {
+   "pipeline": "S",
+   "claude-opus-5": "A",
+   "claude-sonnet-5": "A"
+  },
+  "genius-olympiad": {
+   "pipeline": "A",
+   "claude-opus-5": "C-",
+   "claude-sonnet-5": "B"
+  },
+  "hkiso": {
+   "pipeline": "D",
+   "claude-opus-5": "D",
+   "claude-sonnet-5": "D"
+  },
+  "icho": {
+   "pipeline": "S",
+   "claude-opus-5": "A",
+   "claude-sonnet-5": "A"
+  },
+  "indian-talent-olympiad": {
+   "pipeline": "D",
+   "claude-opus-5": "D",
+   "claude-sonnet-5": "D"
+  },
+  "international-brain-bee": {
+   "pipeline": "A",
+   "claude-opus-5": "A",
+   "claude-sonnet-5": "A"
+  },
+  "itmc": {
+   "pipeline": "D",
+   "claude-opus-5": "B-",
+   "claude-sonnet-5": "B-"
+  },
+  "kmo-korea": {
+   "pipeline": "A",
+   "claude-opus-5": "A",
+   "claude-sonnet-5": "A"
+  },
+  "math-league": {
+   "pipeline": "C-",
+   "claude-opus-5": "C-",
+   "claude-sonnet-5": "C-"
+  },
+  "olimpiada-de-mayo": {
+   "pipeline": "A",
+   "claude-opus-5": "A",
+   "claude-sonnet-5": "A"
+  },
+  "regeneron-sts": {
+   "pipeline": "A",
+   "claude-opus-5": "B",
+   "claude-sonnet-5": "C-"
+  },
+  "sasmo": {
+   "pipeline": "C",
+   "claude-opus-5": "C",
+   "claude-sonnet-5": "C"
+  },
+  "simoc": {
+   "pipeline": "C-",
+   "claude-opus-5": "C-",
+   "claude-sonnet-5": "C-"
+  },
+  "steam-ahead": {
+   "pipeline": "C-",
+   "claude-opus-5": "C-",
+   "claude-sonnet-5": "C-"
+  },
+  "timo": {
+   "pipeline": "C-",
+   "claude-opus-5": "C-",
+   "claude-sonnet-5": "C-"
+  },
+  "tournament-of-towns": {
+   "pipeline": "A",
+   "claude-opus-5": "A",
+   "claude-sonnet-5": "A"
+  },
+  "usamo-aime-maa": {
+   "pipeline": "A",
+   "claude-opus-5": "A",
+   "claude-sonnet-5": "A"
+  }
+ },
+ "pass": {
+  "kappa_ge_0.7": {
+   "organiser_type": true,
+   "entry_mode": true,
+   "fee_model": true,
+   "jury_published": true,
+   "results_archive": true
+  },
+  "tier_within1_ge_90": false
+ }
+}

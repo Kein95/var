@@ -1,0 +1,5 @@
+# LF everywhere, so released files hash the same on every OS (README lists their SHA-256)
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.jpg binary

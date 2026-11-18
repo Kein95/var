@@ -1,0 +1,467 @@
+{
+  "trang-nguyen-toan-tai": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": null,
+    "A3_note": "Đề/CT được Viện KHGD VN (thuộc Bộ GDĐT) thẩm định nội dung, nhưng đó là thẩm định SP không phải whitelist thi; chưa thấy báo độc lập viết riêng",
+    "sources_anchor": [
+      "https://trangnguyen.edu.vn/tin-tuc/5-diem-moi-cua-cuoc-thi-trang-nguyen-toan-tai-nam-hoc-2024-2025"
+    ]
+  },
+  "olympic-toan-tuoi-tho": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "NXBGD phối hợp Sở GDĐT tỉnh đăng cai luân phiên hàng năm (không cố định 1 tỉnh); VnExpress/Dân Trí đưa tin",
+    "sources_anchor": [
+      "https://vnexpress.net/olympic-toan-tuoi-tho-online-2026-khep-lai-voi-giai-thuong-gan-1-5-ty-dong-5093899.html",
+      "https://dantri.com.vn/giao-duc/olympic-toan-tuoi-tho-online-2026-buoc-vao-giai-doan-nuoc-rut-20260526184809343.htm"
+    ]
+  },
+  "vio-global-champion": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "FPT + Viện KHGD VN (thuộc Bộ GDĐT) đồng tổ chức; Nhân Dân, VietnamNet đưa tin độc lập",
+    "sources_anchor": [
+      "https://nhandan.vn/fpt-va-vien-khoa-hoc-giao-duc-viet-nam-ra-mat-san-choi-toan-quoc-te-post923467.html",
+      "https://vietnamnet.vn/khoi-dong-san-choi-toan-quoc-te-truc-tuyen-cho-hoc-sinh-tu-6-13-tuoi-2463022.html"
+    ]
+  },
+  "english-champion": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Do Hội Khuyến học VN, EQuest, VATC tổ chức (không phải Bộ/Sở GDĐT); VnExpress/Tiền Phong đưa tin",
+    "sources_anchor": [
+      "https://vnexpress.net/cuoc-thi-english-champion-2016-co-tong-giai-thuong-26-5-ty-dong-3356124.html",
+      "https://tienphong.vn/english-champion-cuoc-thi-tieng-anh-hoan-toan-mien-phi-post765688.tpo"
+    ]
+  },
+  "eov-english-olympics-vietnam": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "P",
+    "A3_note": "Do VIPA + ĐH Ngoại thương tổ chức, không thấy Bộ GDĐT; Tiền Phong bài đọc như PR",
+    "sources_anchor": [
+      "https://tienphong.vn/english-olympics-of-vietnam-eov-2023-be-phong-dua-ban-tre-viet-tro-thanh-cong-dan-toan-cau-post1594142.tpo"
+    ]
+  },
+  "veo-vietnam-economics-olympiad": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "Viện KHGD VN (thuộc Bộ GDĐT) phối hợp Edmicro tổ chức; Giáo dục Việt Nam đưa tin nhiều bài độc lập",
+    "sources_anchor": [
+      "https://giaoduc.net.vn/hang-nghin-thi-sinh-dang-ky-tham-gia-ky-thi-olympic-kinh-te-viet-nam-veo-2025-post251671.gd",
+      "https://giaoduc.net.vn/dua-tai-kien-thuc-kinh-te-tai-chinh-chuan-quoc-te-danh-cho-hoc-sinh-trung-hoc-post227087.gd"
+    ]
+  },
+  "myts-vietnam": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Đời sống & Pháp luật điều tra đề MYTS giống đề quốc tế khác (báo độc lập, phê bình)",
+    "sources_anchor": [
+      "https://doisongphapluat.com.vn/la-lung-de-thi-myts-cua-hoi-toan-hoc-viet-nam-giong-nhieu-de-thi-quoc-te-a268051.html"
+    ]
+  },
+  "aplo-vn": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Chỉ có rice-ins.com (đơn vị đưa cuộc thi vào VN) và trang quốc tế, không có báo VN",
+    "sources_anchor": [
+      "https://www.rice-ins.com/chuong-trinh-trai-nghiem-iot/post/16294/olympic-ngon-ngu-hoc-chau-a-thai-binh-duong-aplo-2022.html"
+    ]
+  },
+  "iklc-vn": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Chỉ có rice-ins.com và trang trường (PR), không có báo độc lập",
+    "sources_anchor": [
+      "https://www.rice-ins.com/ki-thi-trong-nuoc/post/16295/ky-thi-tieng-anh-quoc-te-kangaroo-iklc.html"
+    ]
+  },
+  "hkico-vn": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Chỉ có website Fermat Education (đơn vị tổ chức), không có báo độc lập",
+    "sources_anchor": [
+      "https://olympic.fermat.edu.vn/tag/hkico/"
+    ]
+  },
+  "imo": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "Bộ GDĐT tuyển/công bố đội tuyển IMO hàng năm; Tiền Phong, VnExpress đưa tin KQ",
+    "sources_anchor": [
+      "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/6-6-hoc-sinh-doi-tuyen-quoc-gia-viet-nam-doat-huy-chuong-tai-ky-thi-thi-olympic-toan-quoc-te-imo-nam-2026-279.html",
+      "https://tienphong.vn/bo-gddt-cong-bo-danh-sach-doi-tuyen-quoc-gia-du-thi-olympic-quoc-te-nam-2025-post1729646.tpo"
+    ]
+  },
+  "ipho": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "Bộ GDĐT tuyển đội theo Thông tư 17/2023; VnExpress đưa tin danh sách/KQ",
+    "sources_anchor": [
+      "https://moet.gov.vn/tin-tuc/tin-tong-hop2/toan-bo-doi-tuyen-viet-nam-gianh-huy-chuong-tai-olympic-vat-li-quoc-te-2026.html",
+      "https://vnexpress.net/danh-sach-37-hoc-sinh-duoc-chon-vao-doi-tuyen-olympic-quoc-te-nam-2026-5057275.html"
+    ]
+  },
+  "icho": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "Bộ GDĐT đón đoàn về nước; VnExpress đưa tin KQ hàng năm",
+    "sources_anchor": [
+      "https://moet.gov.vn/tin-tuc/tin-tong-hop2/bo-gddt-don-doan-hoc-sinh-gianh-4-huy-chuong-vang-tai-olympic-hoa-hoc-quoc-te-2026-tro-ve-nuoc.html",
+      "https://vnexpress.net/viet-nam-dung-dau-olympic-hoa-hoc-quoc-te-5099098.html"
+    ]
+  },
+  "ibo": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "Bộ GDĐT công bố KQ đội tuyển; VietnamNet đưa tin độc lập",
+    "sources_anchor": [
+      "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/don-doi-tuyen-olympic-sinh-hoc-quoc-te-2026-tro-ve-sau-thanh-tich-4-huy-chuong-bac-281.html",
+      "https://vietnamnet.vn/viet-nam-gianh-4-huy-chuong-bac-olympic-sinh-hoc-quoc-te-nam-2026-2537009.html"
+    ]
+  },
+  "ioi": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "Bộ GDĐT công bố KQ đội tuyển; VietnamNet đưa tin độc lập",
+    "sources_anchor": [
+      "https://moet.gov.vn/tin-tuc/tin-tong-hop2/doi-tuyen-olympic-tin-hoc-quoc-te-tro-ve-nuoc-voi-dau-an-trong-nhom-8-quoc-gia-dan-dau.html",
+      "https://vietnamnet.vn/viet-nam-gianh-1-huy-chuong-vang-olympic-tin-hoc-quoc-te-nam-2026-2545456.html"
+    ]
+  },
+  "ioaa": {
+    "A2_ministry_whitelist": ["VN-MOET", "VN-SoGD-HaNoi"],
+    "A3_press_independent": "Y",
+    "A3_note": "Bộ GDĐT giao Sở GDĐT Hà Nội tuyển đội; Giáo dục & Thời đại đưa tin KQ",
+    "sources_anchor": [
+      "https://hanoi.edu.vn/phong-quan-ly-thi-va-kdcl/gioi-thieu-de-thi-olympic-quoc-te-vat-ly-thien-van-va-thien-van-hoc-ioaa-lan-th/ctmb/552/4625",
+      "https://giaoducthoidai.vn/5-hoc-sinh-viet-nam-du-thi-olympic-thien-van-va-vat-ly-thien-van-quoc-te-2025-post743380.html"
+    ]
+  },
+  "ijso": {
+    "A2_ministry_whitelist": ["VN-MOET", "VN-SoGD-HaNoi"],
+    "A3_press_independent": "Y",
+    "A3_note": "Bộ GDĐT+UBND HN giao Sở GDĐT HN tuyển đội; Nhân Dân đưa tin KQ",
+    "sources_anchor": [
+      "https://kinhtedothi.vn/ra-mat-doi-tuyen-tham-du-ky-thi-olympic-khoa-hoc-tre-quoc-te-ijso-2024.html",
+      "https://nhandan.vn/sau-hoc-sinh-dai-dien-viet-nam-tham-du-olympic-khoa-hoc-tre-quoc-te-ijso-nam-2025-post924020.html"
+    ]
+  },
+  "ieso": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Chỉ có tin ĐH KHTN/trường chuyên, không thấy báo độc lập đưa tin KQ",
+    "sources_anchor": [
+      "https://geology.hcmus.edu.vn/archives/9418",
+      "https://vi.wikipedia.org/wiki/Olympic_Khoa_h%E1%BB%8Dc_Tr%C3%A1i_%C4%91%E1%BA%A5t_Qu%E1%BB%91c_t%E1%BA%BF"
+    ]
+  },
+  "iol-linguistics": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Đội do RICE huấn luyện (không thấy Bộ GDĐT); Hà Nội Mới, GD&TĐ đưa tin",
+    "sources_anchor": [
+      "https://hanoimoi.vn/thi-sinh-viet-nam-lan-dau-tien-tham-du-olympic-ngon-ngu-hoc-quoc-te-479363.html",
+      "https://giaoducthoidai.vn/hoc-sinh-viet-nam-lan-dau-du-thi-olympic-ngon-ngu-hoc-quoc-te-post525885.html"
+    ]
+  },
+  "egmo": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Không có bằng chứng VN từng gửi đội dự EGMO; báo chỉ đề xuất nên tham gia",
+    "sources_anchor": [
+      "https://tiasang.com.vn/giao-duc/dau-tu-cho-olympic-toan-quoc-te-imo-mot-su-lang-phi/"
+    ]
+  },
+  "apmo": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "Bộ GDĐT công bố KQ chính thức; Thanh Niên/SGGP đưa tin độc lập",
+    "sources_anchor": [
+      "https://moet.gov.vn/tin-tuc/tin-tong-hop2/viet-nam-dat-toi-da-huy-chuong-theo-quy-dinh-tai-olympic-toan-hoc-chau-a-thai-binh-duong-2026.html",
+      "https://thanhnien.vn/hoc-sinh-viet-nam-gianh-huy-chuong-vang-olympic-toan-hoc-chau-a-thai-binh-duong-185260606135452044.htm"
+    ]
+  },
+  "apio-informatics": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "Bộ GDĐT công bố KQ, dùng làm căn cứ chọn đội IOI; Tiền Phong đưa tin",
+    "sources_anchor": [
+      "https://moet.gov.vn/tin-tuc/tin-tong-hop2/viet-nam-gianh-6-huy-chuong-vang-bac-tai-olympic-tin-hoc-chau-a-thai-binh-duong-2026.html",
+      "https://tienphong.vn/hoc-sinh-viet-nam-thang-lon-tai-olympic-tin-hoc-chau-a-thai-binh-duong-post1844862.tpo"
+    ]
+  },
+  "apho-physics": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "Bộ GDĐT công bố KQ, dùng làm căn cứ chọn đội IPhO; SGGP đưa tin",
+    "sources_anchor": [
+      "https://moet.gov.vn/tin-tuc/tin-tong-hop2/8-8-hoc-sinh-viet-nam-gianh-huy-chuong-tai-olympic-vat-li-chau-a-2026.html",
+      "https://www.sggp.org.vn/doi-tuyen-quoc-gia-viet-nam-dat-thanh-tich-cao-tai-olympic-vat-ly-chau-a-2026-post854148.html"
+    ]
+  },
+  "iypt": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Không tìm thấy bằng chứng đội tuyển VN từng tham dự IYPT",
+    "sources_anchor": [
+      "https://iypt.org/past-tournaments/"
+    ]
+  },
+  "icpc": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Cấp đại học, không qua whitelist Bộ; VnExpress đưa tin độc lập",
+    "sources_anchor": [
+      "https://vnexpress.net/viet-nam-lan-dau-co-giai-lap-trinh-quoc-te-icpc-4534576.html"
+    ]
+  },
+  "apmops": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Do KinderWorld tổ chức tại VN (PR); không thấy báo độc lập đưa tin KQ",
+    "sources_anchor": [
+      "https://kinderworld.net/apmops/"
+    ]
+  },
+  "igo-geometry": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "P",
+    "A3_note": "Archimedes School là điểm thi chính thức (PR của đơn vị tổ chức)",
+    "sources_anchor": [
+      "https://aschool.edu.vn/-igo-2025--khi-hinh-hoc-tro-thanh-san-choi-toan-cau.html"
+    ]
+  },
+  "bebras-international": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "VN tham gia từ 2017 (tổ chức tư nhân); VnExpress, Dân Trí đưa tin độc lập",
+    "sources_anchor": [
+      "https://vnexpress.net/hang-trieu-thi-sinh-tham-gia-thach-thuc-tu-duy-thuat-toan-bebras-3561191.html",
+      "https://dantri.com.vn/giao-duc/bebras-xu-the-moi-trong-day-va-hoc-cong-nghe-thong-tin-cho-hoc-sinh-20170504151352539.htm"
+    ]
+  },
+  "ikmc": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Điều tra báo chí: IKMC (IEG) thu phí 400k/thí sinh, không có Bộ/Sở xác nhận",
+    "sources_anchor": [
+      "https://giaoduc.net.vn/ma-tran-cuoc-thi-gan-chu-quoc-te-olympic-chi-can-dong-tien-hoc-sinh-nao-cung-co-the-tham-gia-post254853.gd"
+    ]
+  },
+  "sasmo": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "P",
+    "A3_note": "Dân Việt recap thành tích cá nhân HS, không phân tích/điều tra cuộc thi",
+    "sources_anchor": [
+      "https://danviet.vn/co-be-biet-tuot-so-huu-gia-tai-huy-chuong-giai-thuong-khong-lo-20240523105642714-d1162842.html"
+    ]
+  },
+  "hkimo": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "P",
+    "A3_note": "Chỉ có tin từ Fermat Education (đơn vị tổ chức), không có báo độc lập",
+    "sources_anchor": [
+      "https://olympic.fermat.edu.vn/gioi-thieu/"
+    ]
+  },
+  "timo": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Tuổi Trẻ, Người Lao Động, GD&TĐ đưa tin KQ HS hàng năm",
+    "sources_anchor": [
+      "https://tuoitre.vn/bon-hoc-sinh-tieu-hoc-ha-tinh-gianh-huy-chuong-olympic-toan-quoc-te-timo-2025022411172158.htm",
+      "https://nld.com.vn/mot-hoc-sinh-truong-tu-doat-huy-chuong-bac-olympic-toan-hoc-quoc-te-196250311121924207.htm"
+    ]
+  },
+  "hkiso": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Chỉ có Facebook tổ chức + tin trường quốc tế Philippines, không có báo VN",
+    "sources_anchor": [
+      "https://www.facebook.com/HKISOVietnam/"
+    ]
+  },
+  "seamo": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Tuổi Trẻ, Công an Nhân dân đưa tin KQ đoàn VN độc lập",
+    "sources_anchor": [
+      "https://tuoitre.vn/viet-nam-gianh-1-hcv-ky-thi-olympic-toan-hoc-quoc-te-seamo-20200124101343823.htm",
+      "https://cand.com.vn/giao-duc/seamo-hieu-qua-ky-thi-danh-gia-nang-luc-toan-hoc-bang-tieng-anh-i705366/"
+    ]
+  },
+  "imas": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Không xác nhận được bài báo độc lập nào viết riêng về IMAS tại VN",
+    "sources_anchor": [
+      "https://imas.ieg.vn/"
+    ]
+  },
+  "fmo": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Chỉ có website/Facebook của Fermat Education (đơn vị tổ chức)",
+    "sources_anchor": [
+      "https://olympic.fermat.edu.vn/tag/fmo/"
+    ]
+  },
+  "asmo-goa": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "VOV đưa tin HS Lào Cai đạt điểm tuyệt đối ASMO (Global Olympiads Academy)",
+    "sources_anchor": [
+      "https://vov.gov.vn/hoc-sinh-lao-cai-dan-dau-ky-thi-olympic-quoc-te-asmo-voi-diem-tuyet-doi-dtnew-134658"
+    ]
+  },
+  "kgl-kangaroo-global-linguistics": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Chỉ có Fermat Education/Facebook/trang Hy Lạp, không có báo VN độc lập",
+    "sources_anchor": [
+      "https://olympic.fermat.edu.vn/mo-dang-ky-ky-thi-olympic-tieng-anh-toan-cau-kgl-contest-2026/"
+    ]
+  },
+  "violympic": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "Bộ GDĐT+FPT phối hợp chỉ đạo tổ chức; VietnamNet đưa tin độc lập",
+    "sources_anchor": [
+      "https://vi.wikipedia.org/wiki/Violympic",
+      "https://vietnamnet.vn/fpt-se-dua-cong-nghe-big-data-vr-vao-phat-trien-nen-tang-violympic-i374383.html"
+    ]
+  },
+  "olympic-30-4": {
+    "A2_ministry_whitelist": ["VN-SoGD-HCM"],
+    "A3_press_independent": "Y",
+    "A3_note": "Sở GDĐT TP.HCM tổ chức cho HS chuyên khối 10-11; VTV, Thanh Niên đưa tin",
+    "sources_anchor": [
+      "https://thanhnien.vn/mot-ky-thi-tai-tphcm-co-lich-su-30-nam-duoc-xac-lap-ky-luc-viet-nam-185260405200944724.htm",
+      "https://vtv.vn/giao-duc/ky-thi-olympic-truyen-thong-30-4-lan-thu-xxix-hai-truong-chuyen-cua-tp-ho-chi-minh-dan-dau-ve-so-huy-chuong-20250407084402153.htm"
+    ]
+  },
+  "homc": {
+    "A2_ministry_whitelist": ["VN-MOET", "VN-SoGD-HaNoi"],
+    "A3_press_independent": "N",
+    "A3_note": "Sở GDĐT HN đồng tổ chức từ 2013, Bộ GDĐT phê duyệt mở vòng quốc tế 2018; không thấy báo độc lập",
+    "sources_anchor": [
+      "https://husta.org.vn/hoi-toan-hoc-ha-noi-ket-noi-thuc-day-toan-hoc-phat-trien/"
+    ]
+  },
+  "trai-he-hung-vuong": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Do liên minh 17 trường chuyên tổ chức (không phải Sở/Bộ trực tiếp); GD&TĐ, Báo Pháp Luật đưa tin",
+    "sources_anchor": [
+      "https://giaoducthoidai.vn/20-truong-chuyen-du-trai-he-hung-vuong-2023-tai-vinh-phuc-post649367.html",
+      "https://baophapluat.vn/khai-mac-trai-he-hung-vuong-post483535.html"
+    ]
+  },
+  "duong-len-dinh-olympia": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "Bộ GDĐT và VTV đồng tổ chức (Wikipedia); Thanh Niên/SGGP đưa tin độc lập",
+    "sources_anchor": [
+      "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_l%C3%AAn_%C4%91%E1%BB%89nh_Olympia",
+      "https://thanhnien.vn/duong-len-dinh-olympia-gameshow-lau-doi-nhat-cua-vtv-van-nong-sau-25-nam-185251023091643894.htm"
+    ]
+  },
+  "trang-nguyen-tieng-viet": {
+    "A2_ministry_whitelist": ["VN-MOET"],
+    "A3_press_independent": "Y",
+    "A3_note": "'Được sự ủng hộ của Bộ GDĐT, Sở GDĐT hơn 61 tỉnh'; VietnamPlus đưa tin (giọng PR)",
+    "sources_anchor": [
+      "https://www.vietnamplus.vn/giai-trang-nguyen-tieng-viet-lan-toa-tinh-yeu-tieng-viet-trong-the-he-tre-post941363.vnp"
+    ]
+  },
+  "dau-truong-toan-hoc-vioedu": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Giáo dục Việt Nam điều tra lộ thông tin 20.000 HS; VnExpress/Tuổi Trẻ đưa tin",
+    "sources_anchor": [
+      "https://giaoduc.net.vn/dau-truong-toan-hoc-vioedu-tran-vao-truong-phong-giao-duc-lieu-co-vo-can-post224354.gd"
+    ]
+  },
+  "sof-nso": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Không tìm thấy báo độc lập nhắc riêng tới NSO tại VN",
+    "sources_anchor": [
+      "https://vnolympiad.com/"
+    ]
+  },
+  "sof-imo-india": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "P",
+    "A3_note": "Kenh14/tuvanduhoc: tin PR đăng ký thi TiimEdu, không phải điều tra độc lập",
+    "sources_anchor": [
+      "https://kenh14.vn/olympic-quoc-te-2025-chinh-thuc-khoi-dong-voi-icso-ico-imo-ieo-215250823115318097.chn"
+    ]
+  },
+  "sof-ieo": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "P",
+    "A3_note": "Kenh14/tuvanduhoc: tin PR đăng ký thi TiimEdu, không phải điều tra độc lập",
+    "sources_anchor": [
+      "https://kenh14.vn/olympic-quoc-te-2025-chinh-thuc-khoi-dong-voi-icso-ico-imo-ieo-215250823115318097.chn",
+      "https://tuvanduhoc.org/su-kien/ky-thi-olympic-tieng-anh-quoc-te-ieo-2025"
+    ]
+  },
+  "sof-igko": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Không tìm thấy báo độc lập nhắc riêng tới IGKO tại VN",
+    "sources_anchor": [
+      "https://vnolympiad.com/"
+    ]
+  },
+  "hippo-english-olympiad": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Tiền Phong đưa tin đoàn VN tham dự và đoạt huy chương đầu tiên",
+    "sources_anchor": [
+      "https://tienphong.vn/hoc-sinh-viet-nam-tranh-tai-tai-ky-thi-olympic-tieng-anh-quoc-te-hippo-post1550212.tpo",
+      "https://tienphong.vn/tam-huy-chuong-dau-tien-cua-doan-viet-nam-tai-ky-thi-olympic-tieng-anh-hippo-post1574122.tpo"
+    ]
+  },
+  "toefl-junior-primary-challenge-vn": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "P",
+    "A3_note": "Dân Trí recap sự kiện phát động cuộc thi, dạng PR của IIG",
+    "sources_anchor": [
+      "https://dantri.com.vn/giao-duc/iig-phat-dong-cuoc-thi-toefl-primary-challenge-va-toefl-junior-challenge-ha-noi-2024-2025-20241024203141925.htm"
+    ]
+  },
+  "_general_vn_warnings": [
+    {
+      "url": "https://vietnamnet.vn/gia-mao-bo-gd-dt-to-chuc-cuoc-thi-olympic-toan-hoc-2308800.html",
+      "date": "2024",
+      "gist": "Bộ GDĐT cảnh báo văn bản giả mạo về tổ chức thi Olympic Toán học 2024, đã báo công an xác minh"
+    },
+    {
+      "url": "https://giaoduc.net.vn/bo-gddt-chu-tri-phoi-hop-to-chuc-cac-cuoc-thi-nao-danh-cho-hoc-sinh-pho-thong-post249982.gd",
+      "date": "2024",
+      "gist": "Bộ GDĐT liệt kê 7 cuộc thi chính thức chủ trì/phối hợp cho HS phổ thông; không có Olympic Toán/Lý/Hóa/Anh quốc tế thương mại nào"
+    },
+    {
+      "url": "https://giaoduc.net.vn/ma-tran-cuoc-thi-gan-chu-quoc-te-olympic-chi-can-dong-tien-hoc-sinh-nao-cung-co-the-tham-gia-post254853.gd",
+      "date": "2025-10-28",
+      "gist": "Điều tra: PhIMO, AMC, IKMC, ASMO(RICE) chỉ cần đóng phí 300-450k/thí sinh, không kiểm soát chất lượng, không Bộ/Sở xác nhận"
+    },
+    {
+      "url": "https://tuoitre.vn/bo-giao-duc-yeu-cau-dep-cac-cuoc-thi-gay-ap-luc-cho-hoc-sinh-giao-vien-100260904173729161.htm",
+      "date": "2026-09-04",
+      "gist": "Bộ GDĐT yêu cầu dẹp bớt các cuộc thi gây áp lực học sinh/giáo viên (công văn 5922/BGDĐT-GDPT)"
+    },
+    {
+      "url": "https://daibieunhandan.vn/so-gd-dt-tp-ho-chi-minh-khong-phoi-hop-bat-ky-cuoc-thi-nao-co-thu-phi-hoc-sinh-10398021.html",
+      "date": "2022",
+      "gist": "Sở GDĐT TP.HCM khẳng định không phối hợp/công nhận bất kỳ cuộc thi thu phí học sinh nào"
+    },
+    {
+      "url": "https://tuoitre.vn/phu-huynh-thac-mac-ve-tien-thuong-thi-quoc-te-so-giao-duc-va-dao-tao-tp-hcm-noi-gi-20221026161219685.htm",
+      "date": "2022-10-26",
+      "gist": "Phụ huynh thắc mắc tiền thưởng 'thi quốc tế'; Sở GDĐT TP.HCM nói không xác nhận các cuộc thi loại này"
+    }
+  ]
+}

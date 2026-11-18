@@ -1,0 +1,17 @@
+Two licences apply in this repository; this file covers the second.
+
+1. Code: everything under `src/` and `tests/` is released under the MIT License (see `LICENSE`).
+
+2. Data and text: `data/`, `output/`, `supplements/`, `manual/`, `results/`, `assets/`,
+   `SUPPLEMENT.md`, `README.md` and `case-studies/` are released under the Creative Commons
+   Attribution 4.0 International License (CC BY 4.0),
+   https://creativecommons.org/licenses/by/4.0/legalcode
+
+   The records quote short passages from public competition pages and cite
+   their URLs; those quotations remain the property of their publishers and are
+   reproduced here as evidence under fair-dealing and quotation exceptions.
+   Screenshots in `case-studies/` capture public pages as they appeared at the
+   stated time and are provided as evidence, not as licensed content.
+
+Copyright holder for both: Kien Ho Trung.
+

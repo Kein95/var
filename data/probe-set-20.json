@@ -1,0 +1,102 @@
+[
+ {
+  "id": "regeneron-sts",
+  "name": "Regeneron Science Talent Search",
+  "website": "https://www.societyforscience.org/regeneron-sts/"
+ },
+ {
+  "id": "itmc",
+  "name": "International Talent Mathematics Contest",
+  "website": "https://thaitalenttraining.com/ITMC.html"
+ },
+ {
+  "id": "indian-talent-olympiad",
+  "name": "Indian Talent Olympiad (ITO)",
+  "website": "https://www.indiantalent.org"
+ },
+ {
+  "id": "aimo",
+  "name": "Asia International Mathematical Olympiad Open",
+  "website": "https://www.aimo.world/"
+ },
+ {
+  "id": "simoc",
+  "name": "Singapore International Math Olympiad Challenge",
+  "website": "https://simoc.sg/"
+ },
+ {
+  "id": "genius-olympiad",
+  "name": "Genius Olympiad",
+  "website": "https://geniusolympiad.org"
+ },
+ {
+  "id": "olimpiada-de-mayo",
+  "name": "Olimpiada de Mayo",
+  "website": "https://www.oma.org.ar/contents/paginas/olimpiada_mayo.html"
+ },
+ {
+  "id": "egmo",
+  "name": "European Girls' Mathematical Olympiad",
+  "website": "https://www.egmo.org/"
+ },
+ {
+  "id": "sasmo",
+  "name": "Singapore and Asian Schools Math Olympiad",
+  "website": "https://sasmo.simcc.org/"
+ },
+ {
+  "id": "asmo-goa",
+  "name": "Asia Science & Mathematics Olympiad",
+  "website": "https://globalolympiadsacademy.com/asmo/"
+ },
+ {
+  "id": "hkiso",
+  "name": "Hong Kong International Science Olympiad",
+  "website": "https://www.ocecsg.com/hkiso1.html"
+ },
+ {
+  "id": "tournament-of-towns",
+  "name": "International Mathematical Tournament of the Towns",
+  "website": "https://www.turgor.ru/en/"
+ },
+ {
+  "id": "usamo-aime-maa",
+  "name": "USA Mathematical Olympiad / American Invitational Mathematics Examination",
+  "website": "https://maa.org/maa-invitational-competitions/"
+ },
+ {
+  "id": "kmo-korea",
+  "name": "Korean Mathematical Olympiad",
+  "website": null
+ },
+ {
+  "id": "international-brain-bee",
+  "name": "International Brain Bee",
+  "website": "https://www.thebrainbee.org/"
+ },
+ {
+  "id": "math-league",
+  "name": "Math League",
+  "website": "https://mathleague.com/"
+ },
+ {
+  "id": "icho",
+  "name": "International Chemistry Olympiad",
+  "website": "https://www.icho-official.org/"
+ },
+ {
+  "id": "steam-ahead",
+  "name": "STEAM AHEAD (Global Finals)",
+  "website": "https://steamahead.simcc.org/"
+ },
+ {
+  "id": "timo",
+  "name": "TIMO (The International Math Olympiad, marketed regionally as \"Thailand International Mathematical Olympiad\")",
+  "website": "https://www.thaiimo.com/"
+ },
+ {
+  "id": "apho-physics",
+  "name": "Asian Physics Olympiad",
+  "website": "https://www.apho2025.sa/"
+ }
+]

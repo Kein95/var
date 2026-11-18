@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "VAR: Testing Agent Invariance in Third-Party AI Assessment for Smart Cities"
+version: 1.2.0
+repository-code: "https://github.com/Kein95/var"
+license: MIT
+authors:
+  - family-names: Ho Trung
+    given-names: Kien
+  - family-names: Doan
+    given-names: Phuong Anh
+  - family-names: Tran
+    given-names: Xuan Huy
+  - family-names: Dam
+    given-names: Kim Ngan
+  - family-names: Phan
+    given-names: Ha Minh
+preferred-citation:
+  type: conference-paper
+  title: "VAR: Testing Agent Invariance in Third-Party AI Assessment for Smart Cities"
+  collection-title: "RIVF 2026 - The 20th International Conference on Computing and Communication Technologies"
+  year: 2026
+  authors:
+    - family-names: Ho Trung
+      given-names: Kien
+    - family-names: Doan
+      given-names: Phuong Anh
+    - family-names: Tran
+      given-names: Xuan Huy
+    - family-names: Dam
+      given-names: Kim Ngan
+    - family-names: Phan
+      given-names: Ha Minh

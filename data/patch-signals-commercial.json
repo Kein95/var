@@ -1,0 +1,341 @@
+{
+  "cowbellpedia-nigeria": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://tribuneonlineng.com/lagos-ogun-students-win-2025-cowbellpedia-maths-contest/",
+      "https://en.wikipedia.org/wiki/Cowbellpedia"
+    ]
+  },
+  "math-league": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "award_note": "not %-tiered: top2 schools/students per contest+top scorer/school",
+    "sources_signal": [
+      "https://www.mathleague.com/index.php/31-mathleaguewebsite/general/62-rules"
+    ]
+  },
+  "noetic-learning-math-contest": {
+    "jury_published": "N",
+    "results_archive": "Y",
+    "sources_signal": [
+      "https://www.noetic-learning.com/mathcontest/results.jsp",
+      "https://artofproblemsolving.com/wiki/index.php/Noetic_Learning_Math_Contest"
+    ]
+  },
+  "google-science-fair": {
+    "jury_published": "Y",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://www.googlesciencefair.com/competition/judges",
+      "https://www.scientificamerican.com/article/google-science-fair-finalists/",
+      "https://blog.google/products-and-platforms/products/education/2019-google-science-fair-winners/"
+    ]
+  },
+  "sasmo": {
+    "award_rate_pct": 40,
+    "award_note": "G8/S12/B20=40% (varies if country cohort<500)",
+    "sources_signal": [
+      { "url": "https://blog.sparkedu.com/blog/2024/05/27/understanding-your-childs-sasmo-performance-a-comprehensive-guide/", "claimed": "partner-site" },
+      { "url": "https://eclatinstitute.sg/blog/Singapore-and-Asian-Schools-Math-Olympiad-SASMO", "claimed": "partner-site" }
+    ]
+  },
+  "hkimo": {
+    "award_rate_pct": 80,
+    "award_note": "G>=80%ile/S>=60/B>=40/Merit>=20; bottom 20% no award",
+    "fee_usd": 24.1,
+    "sources_signal": [
+      { "url": "https://globalolympiadsacademy.com/hkimo-3/", "claimed": "partner-site" }
+    ]
+  },
+  "hkiso": {
+    "award_rate_pct": 48,
+    "award_note": "G8/S16/B24=48% confirmed; Merit % unstated",
+    "fee_usd": 24.1,
+    "sources_signal": [
+      { "url": "https://globalolympiadsacademy.com/hkiso/", "claimed": "partner-site" }
+    ]
+  },
+  "seamo": {
+    "award_rate_pct": 40,
+    "award_note": "G8/S12/B20=40%",
+    "sources_signal": [
+      "https://seamo-official.org/guidelines/"
+    ]
+  },
+  "wmi": {
+    "award_rate_pct": 75,
+    "award_note": "Prelim G10/S20/B20/Merit25=75% (25% participation-only)",
+    "fee_usd": 19.3,
+    "sources_signal": [
+      "https://www.wminv.org/",
+      "https://www.wminv.org/Subpage/GeneralInfomation.aspx"
+    ]
+  },
+  "itmc": {
+    "fee_usd": 20.25,
+    "sources_signal": [
+      "https://thaitalenttraining.com/ITMC.html",
+      "https://mathchallenge.in.th/schedule-and-fees/"
+    ]
+  },
+  "fmo": {
+    "award_rate_pct": 60,
+    "award_note": "G10/S20/B30=60%, GOA franchise page (verify matches fmovietnam site)",
+    "sources_signal": [
+      { "url": "https://globalolympiadsacademy.com/fmo/", "claimed": "partner-site" }
+    ]
+  },
+  "kmc-malaysia": {
+    "award_rate_pct": 50,
+    "award_note": "top10% medal(G/S/B)+next40% Honourable Mention=50%",
+    "jury_published": "N",
+    "results_archive": "N",
+    "fee_usd": 9.6,
+    "sources_signal": [
+      "https://www.kangaroomath.com.my/faqs/",
+      "https://www.kangaroomath.com.my/procedurefees/"
+    ]
+  },
+  "kmnr": {
+    "fee_usd": 0,
+    "sources_signal": [
+      "https://read1bogorplus.com/blog/read/kmnr-dan-ogm-lomba-matematika-yang-kurang-keren",
+      "https://info.kpmsurabaya.id/kmnr-kompetisi-matematika-nalaria-realistik/"
+    ]
+  },
+  "asmo-goa": {
+    "award_rate_pct": 60,
+    "award_note": "GOA-family standard: top60% awarded (G/S/B+Achiever/Merit), inferred from sister-contest pages",
+    "sources_signal": [
+      { "url": "https://globalolympiadsacademy.com/asmo/", "claimed": "partner-site" },
+      { "url": "https://globalolympiadsacademy.com/pimso/", "claimed": "partner-site" }
+    ]
+  },
+  "pimso-goa": {
+    "award_rate_pct": 60,
+    "award_note": "top60%/grade qualify & entitled to G/S/B/Achiever/Merit award",
+    "sources_signal": [
+      { "url": "https://globalolympiadsacademy.com/pimso/", "claimed": "partner-site" }
+    ]
+  },
+  "hxc-goa": {
+    "award_rate_pct": 60,
+    "award_note": "G10/S20/B30=60% by global rank",
+    "sources_signal": [
+      { "url": "https://globalolympiadsacademy.com/hxc/", "claimed": "partner-site" },
+      "https://www.mathlympia.com/olympiads/hxc-qualifier"
+    ]
+  },
+  "simso-goa": {
+    "award_rate_pct": 60,
+    "award_note": "G8/S12/B20+Challenger=60% total awarded",
+    "fee_usd": 24.1,
+    "sources_signal": [
+      { "url": "https://globalolympiadsacademy.com/simso/", "claimed": "partner-site" }
+    ]
+  },
+  "unified-council-nstse": {
+    "award_rate_pct": 10,
+    "award_note": "Class Rankers=top10%/class get medal+cert (score>=50%)",
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://www.examrace.com/NSTSE/NSTSE-Information/NSTSE-Awards.html",
+      "https://www.unifiedcouncil.com/recognition-for-toppers.html"
+    ]
+  },
+  "crest-mathematics-olympiad": {
+    "award_rate_pct": 50,
+    "award_note": "G(top10%)+S(93-96%ile)+B(90-93%ile) nested in Merit(top25%); HM 25-50%; ~50% total",
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://www.crestolympiads.com/awards"
+    ]
+  },
+  "crest-english-olympiad": {
+    "award_rate_pct": 50,
+    "award_note": "same tiers as CREST Maths: G/S/B+Merit(25%)+HM(25-50%)=~50% total",
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://www.crestolympiads.com/awards"
+    ]
+  },
+  "indian-talent-olympiad": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://www.indiantalent.org/olympiad-ranking",
+      "https://www.indiantalent.org/olympiad-awards-prizes"
+    ]
+  },
+  "humming-bird-olympiad": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://olympiads.co.in/index/Students"
+    ]
+  },
+  "tio-the-international-olympiad": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "award_note": "org states 'percentage/pass or fail not applicable'; rank-only",
+    "sources_signal": [
+      "https://www.theinternationalolympiad.com/international-olympiad-ranking"
+    ]
+  },
+  "iymc": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "award_note": "top3/country (Final round, score>=50%); fixed count not %",
+    "sources_signal": [
+      "https://iymc.info/en/awards",
+      "https://iymc.info/docs/IYMC_Prizes_and_Awards.pdf"
+    ]
+  },
+  "global-olympiad-foundation": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://www.globalolympiad.com/",
+      "https://www.facebook.com/globalolympiadfederation/"
+    ]
+  },
+  "world-scholars-cup": {
+    "jury_published": "N",
+    "results_archive": "Y",
+    "award_note": "no single published %; unofficial est. gold~top10-15% per subject",
+    "sources_signal": [
+      "https://en.wikipedia.org/wiki/World_Scholar's_Cup",
+      "https://results.scholarscup.org/"
+    ]
+  },
+  "spelling-bee-of-china": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://www.sixthtone.com/news/1001060"
+    ]
+  },
+  "asia-spelling-cup": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://en.wikipedia.org/wiki/Asia_Spelling_Cup",
+      "https://www.asiaspell.com/about.html"
+    ]
+  },
+  "kgl-kangaroo-global-linguistics": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://www.kglcontest.org/about-kgl/"
+    ]
+  },
+  "scripps-national-spelling-bee": {
+    "jury_published": "Y",
+    "sources_signal": [
+      "https://spellingbee.com/rules",
+      "https://en.wikipedia.org/wiki/94th_Scripps_National_Spelling_Bee"
+    ]
+  },
+  "google-code-in": {
+    "jury_published": "N",
+    "results_archive": "Y",
+    "award_note": "fixed 2 grand-prize+3 finalists per participating org, not %-based",
+    "sources_signal": [
+      "https://opensource.googleblog.com/2019/01/google-code-in-2018-winners.html",
+      "https://opensource.googleblog.com/2020/02/announcing-our-google-code-in-2019.html"
+    ]
+  },
+  "icas-unsw-janison": {
+    "award_rate_pct": 46,
+    "award_note": "HD1%+Distinction10%+Credit25%+Merit10%=46% of participants",
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://preppath.com.au/guides/icas-results-and-awards",
+      "https://www.icasassessments.com/icas-achievement-levels/"
+    ]
+  },
+  "toefl-junior-primary-challenge-vn": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "fee_usd": 0,
+    "sources_signal": [
+      "https://iigvietnam.com/hai-phong-tham-du-mien-phi-bai-thi-trai-nghiem-toefl-primary-toefl-junior-tai-cuoc-thi-tieng-anh-quoc-te-toefl-challenge-nam-hoc-2025-2026/"
+    ]
+  },
+  "ioe-olympic-tieng-anh": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "award_note": "fixed national counts (14-54 Gold etc.), not %-published",
+    "sources_signal": [
+      "https://thuvienphapluat.vn/phap-luat/the-le-cuoc-thi-ioe-tieng-anh-nam-hoc-20232024-giai-thuong-cua-cuoc-thi-olympic-tieng-anh-tren-inte-138277.html"
+    ]
+  },
+  "violympic": {
+    "jury_published": "N",
+    "sources_signal": [
+      "https://www.vietnamplus.vn/hon-7400-hoc-sinh-doat-giai-quoc-gia-violympic-20212022-post793751.vnp"
+    ]
+  },
+  "trang-nguyen-tieng-viet": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "award_note": "tiered named ranks (Trang Nguyen...Tien Sy+1st-3rd+Encouragement), no % published",
+    "sources_signal": [
+      "https://trangnguyen.edu.vn/tin-tuc/the-le-san-choi-trang-nguyen-tieng-viet-nam-hoc-2025-2026",
+      "https://vndoc.com/the-le-san-choi-trang-nguyen-tieng-viet-332441"
+    ]
+  },
+  "trang-nguyen-toan-tai": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "award_note": "fixed cash prizes rank1-10 + certs to ~90 finalists (Grand Finals), no %",
+    "sources_signal": [
+      "https://trangnguyen.edu.vn/tin-tuc/5-diem-moi-cua-cuoc-thi-trang-nguyen-toan-tai-nam-hoc-2024-2025"
+    ]
+  },
+  "dau-truong-toan-hoc-vioedu": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "award_note": "score-threshold tiers (27+=G,25-26=S,23-24=B,21-22=Merit), not %-published",
+    "sources_signal": [
+      "https://tintuc.vio.edu.vn/the-le-dau-truong-vioedu-khu-vuc-nam-hoc-2025-2026/"
+    ]
+  },
+  "vio-global-champion": {
+    "award_rate_pct": 30,
+    "award_note": "G top5%(>=80pt)/S top10%(>=70pt)/B top15%(>=55pt)=30%",
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://tintuc.vio.edu.vn/chinh-thuc-ra-mat-san-choi-toan-hoc-quoc-te-vio-global-champion/"
+    ]
+  },
+  "eov-english-olympics-vietnam": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "award_note": "total prize ~300M VND, no %/tier published",
+    "sources_signal": [
+      "https://englisholympics.vn/the-le-bang-cap-1-cap-2/"
+    ]
+  },
+  "iklc-vn": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://www.rice-ins.com/ki-thi-trong-nuoc/post/16295/ky-thi-tieng-anh-quoc-te-kangaroo-iklc.html"
+    ]
+  },
+  "hkico-vn": {
+    "jury_published": "N",
+    "results_archive": "N",
+    "sources_signal": [
+      "https://olympic.fermat.edu.vn/hkico-2023-thong-bao-ket-qua-vong-loai-va-huong-dan-dang-ky-vong-quoc-gia/"
+    ]
+  }
+}

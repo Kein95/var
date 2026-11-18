@@ -1,0 +1,462 @@
+{
+ "imo": {
+  "founded_year": 1959,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Mathematical_Olympiad"
+ },
+ "ipho": {
+  "founded_year": 1967,
+  "A4_years_verified": 56,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Physics_Olympiad"
+ },
+ "icho": {
+  "countries_participating": 84,
+  "founded_year": 1968,
+  "A4_years_verified": 58,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Chemistry_Olympiad"
+ },
+ "ibo": {
+  "countries_participating": 77,
+  "founded_year": 1990,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Biology_Olympiad"
+ },
+ "ioi": {
+  "founded_year": 1989,
+  "A4_years_verified": 38,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Olympiad_in_Informatics"
+ },
+ "ioaa": {
+  "countries_participating": 64,
+  "founded_year": 2007,
+  "A4_years_verified": 18,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Olympiad_on_Astronomy_and_Astrophysics"
+ },
+ "iao-astronomy": {
+  "founded_year": 1996,
+  "A4_years_verified": 18,
+  "source_pop": "https://eaae-astronomy.org/news/international-astronomy-olympiad"
+ },
+ "ijso": {
+  "countries_participating": 21,
+  "founded_year": 2004,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Junior_Science_Olympiad"
+ },
+ "ieso": {
+  "countries_participating": 31,
+  "founded_year": 2007,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Earth_Science_Olympiad"
+ },
+ "iol-linguistics": {
+  "countries_participating": 46,
+  "entrants_annual": 255,
+  "founded_year": 2003,
+  "A4_years_verified": 23,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Linguistics_Olympiad"
+ },
+ "igeo-geography": {
+  "countries_participating": 48,
+  "entrants_annual": 184,
+  "founded_year": 1996,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Geography_Olympiad"
+ },
+ "ieo-economics": {
+  "countries_participating": 52,
+  "entrants_annual": 258,
+  "founded_year": 2018,
+  "A4_years_verified": 9,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Economics_Olympiad"
+ },
+ "ipo-philosophy": {
+  "countries_participating": 34,
+  "founded_year": 1993,
+  "A4_years_verified": 34,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Philosophy_Olympiad"
+ },
+ "ioai-ai": {
+  "countries_participating": 108,
+  "entrants_annual": 466,
+  "founded_year": 2024,
+  "A4_years_verified": 3,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Olympiad_in_Artificial_Intelligence"
+ },
+ "egmo": {
+  "countries_participating": 67,
+  "founded_year": 2012,
+  "A4_years_verified": 15,
+  "source_pop": "https://en.wikipedia.org/wiki/European_Girls%27_Mathematical_Olympiad"
+ },
+ "apmo": {
+  "founded_year": 1989,
+  "A4_years_verified": 0,
+  "source_pop": "https://en.wikipedia.org/wiki/Asian_Pacific_Mathematics_Olympiad"
+ },
+ "apio-informatics": {
+  "founded_year": 2007,
+  "A4_years_verified": 0,
+  "source_pop": "http://wcipeg.com/wiki/Asia-Pacific_Informatics_Olympiad"
+ },
+ "apho-physics": {
+  "countries_participating": 27,
+  "founded_year": 2000,
+  "A4_years_verified": 26,
+  "source_pop": "https://en.wikipedia.org/wiki/Asian_Physics_Olympiad"
+ },
+ "eupho-physics": {
+  "founded_year": 2017,
+  "A4_years_verified": 9,
+  "source_pop": "https://eupho.ee/archive/"
+ },
+ "bmo-balkan": {
+  "founded_year": 1984,
+  "A4_years_verified": 40,
+  "source_pop": "https://en.wikipedia.org/wiki/Balkan_Mathematical_Olympiad"
+ },
+ "jbmo-junior-balkan": {
+  "founded_year": 1997,
+  "source_pop": "https://en-academic.com/dic.nsf/enwiki/1169978"
+ },
+ "memo": {
+  "founded_year": 2007,
+  "A4_years_verified": 24,
+  "source_pop": "https://www.memo-official.org/MEMO/contests/previous/"
+ },
+ "cono-sur": {
+  "founded_year": 1988,
+  "countries_participating": 8,
+  "source_pop": "https://www.omapa.org/category/cono-sur/"
+ },
+ "oim-iberoamerican": {
+  "founded_year": 1985,
+  "countries_participating": 22,
+  "A4_years_verified": 40,
+  "source_pop": "https://rsme.es/olimpiada-iberoamericana-de-matematicas/"
+ },
+ "iom-metropolises": {
+  "founded_year": 2016,
+  "countries_participating": 28,
+  "claimed": true,
+  "source_pop": "https://www.mos.ru/en/news/item/84144073/"
+ },
+ "eoes-experimental-science": {
+  "founded_year": 2003,
+  "countries_participating": 23,
+  "entrants_annual": 135,
+  "source_pop": "https://en.wikipedia.org/wiki/European_Olympiad_of_Experimental_Science"
+ },
+ "iypt": {
+  "founded_year": 1988,
+  "countries_participating": 35,
+  "A4_years_verified": 39,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Young_Physicists%27_Tournament"
+ },
+ "ceoi": {
+  "founded_year": 1994,
+  "A4_years_verified": 32,
+  "source_pop": "https://en.wikipedia.org/wiki/Central_European_Olympiad_in_Informatics"
+ },
+ "boi-baltic": {
+  "founded_year": 1995,
+  "countries_participating": 10,
+  "claimed": true,
+  "A4_years_verified": 0,
+  "source_pop": "https://boi2025.mat.umk.pl/"
+ },
+ "icpc": {
+  "founded_year": 1970,
+  "A4_years_verified": 22,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Collegiate_Programming_Contest"
+ },
+ "putnam": {
+  "founded_year": 1938,
+  "entrants_annual": 3988,
+  "A4_years_verified": 88,
+  "source_pop": "https://en.wikipedia.org/wiki/William_Lowell_Putnam_Mathematical_Competition"
+ },
+ "im2c": {
+  "founded_year": 2015,
+  "countries_participating": 39,
+  "A4_years_verified": 11,
+  "source_pop": "https://en.wikipedia.org/wiki/International_Mathematical_Modeling_Challenge"
+ },
+ "imso": {
+  "countries_participating": 24,
+  "claimed": true,
+  "source_pop": "https://imso-official.org/"
+ },
+ "egoi": {
+  "founded_year": 2021,
+  "source_pop": "https://egoi.org/"
+ },
+ "isef": {
+  "countries_participating": 70,
+  "entrants_annual": 1725,
+  "founded_year": 1950,
+  "source_pop": "https://www.societyforscience.org/isef/",
+  "claimed": true
+ },
+ "eucys": {
+  "entrants_annual": 150,
+  "source_pop": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/eucys_en",
+  "claimed": true
+ },
+ "wro": {
+  "countries_participating": 100,
+  "entrants_annual": 100000,
+  "founded_year": 2004,
+  "source_pop": "https://wro-association.org/",
+  "claimed": true
+ },
+ "apmops": {
+  "countries_participating": 10,
+  "founded_year": 1990,
+  "source_pop": "https://apmops.hci.edu.sg/"
+ },
+ "igo-geometry": {
+  "countries_participating": 59,
+  "entrants_annual": 4600,
+  "founded_year": 2014,
+  "source_pop": "https://igo-official.com/?lang=en"
+ },
+ "itym": {
+  "countries_participating": 20,
+  "source_pop": "https://www.itym.org/",
+  "claimed": true
+ },
+ "amc-maa": {
+  "founded_year": 1950,
+  "source_pop": "https://en.wikipedia.org/wiki/American_Mathematics_Competitions"
+ },
+ "usamo-aime-maa": {
+  "founded_year": 1972,
+  "source_pop": "https://en.wikipedia.org/wiki/United_States_of_America_Mathematical_Olympiad"
+ },
+ "amc-amt-australia": {
+  "founded_year": 1976,
+  "source_pop": "https://en.wikipedia.org/wiki/Australian_Mathematics_Competition"
+ },
+ "bmo-uk": {
+  "entrants_annual": 1857,
+  "source_pop": "https://en.wikipedia.org/wiki/British_Mathematical_Olympiad"
+ },
+ "bpho-uk": {
+  "founded_year": 1979,
+  "source_pop": "https://en.wikipedia.org/wiki/British_Physics_Olympiad"
+ },
+ "comc-canada": {
+  "founded_year": 1996,
+  "source_pop": "https://en.wikipedia.org/wiki/Canadian_Open_Mathematics_Challenge"
+ },
+ "cmo-canada": {
+  "entrants_annual": 95,
+  "founded_year": 1969,
+  "A4_years_verified": 56,
+  "source_pop": "https://cms.math.ca/competitions/cmo/"
+ },
+ "kmo-korea": {
+  "founded_year": 1988,
+  "source_pop": "https://en.wikipedia.org/wiki/Korean_Mathematical_Olympiad"
+ },
+ "smo-singapore": {
+  "founded_year": 1956,
+  "source_pop": "https://en.wikipedia.org/wiki/Singapore_Mathematical_Olympiad"
+ },
+ "hkmo-hongkong": {
+  "founded_year": 1983,
+  "A4_years_verified": 42,
+  "source_pop": "https://www.edb.gov.hk/en/curriculum-development/kla/ma/res/sa/hkmo-index.html"
+ },
+ "mathcounts-usa": {
+  "founded_year": 1983,
+  "A4_years_verified": 42,
+  "source_pop": "https://en.wikipedia.org/wiki/MATHCOUNTS"
+ },
+ "science-olympiad-usa": {
+  "founded_year": 1974,
+  "source_pop": "https://en.wikipedia.org/wiki/Science_Olympiad"
+ },
+ "bebras-international": {
+  "founded_year": 2004,
+  "countries_participating": 83,
+  "source_pop": "https://en.wikipedia.org/wiki/Bebras"
+ },
+ "obm-brazil": {
+  "founded_year": 1979,
+  "source_pop": "https://en.wikipedia.org/wiki/Brazilian_Mathematical_Olympiad"
+ },
+ "obmep-brazil": {
+  "founded_year": 2005,
+  "entrants_annual": 18500000,
+  "source_pop": "https://en.wikipedia.org/wiki/OBMEP"
+ },
+ "pmo-philippines": {
+  "founded_year": 1984,
+  "source_pop": "https://en.wikipedia.org/wiki/Philippine_Mathematical_Olympiad"
+ },
+ "om-poland": {
+  "founded_year": 1949,
+  "source_pop": "https://om.sem.edu.pl/"
+ },
+ "caribou-contests": {
+  "countries_participating": 35,
+  "entrants_annual": 50000,
+  "source_pop": "https://cariboutests.com/",
+  "claimed": true
+ },
+ "math-kangaroo-usa": {
+  "countries_participating": 84,
+  "founded_year": 1991,
+  "source_pop": "https://en.wikipedia.org/wiki/Math_Kangaroo",
+  "claimed": true
+ },
+ "regeneron-sts": {
+  "countries_participating": 1,
+  "entrants_annual": 2000,
+  "founded_year": 1942,
+  "A4_years_verified": 85,
+  "source_pop": "https://en.wikipedia.org/wiki/Regeneron_Science_Talent_Search",
+  "claimed": true
+ },
+ "thermo-fisher-junior-innovators-challenge": {
+  "countries_participating": 1,
+  "founded_year": 2010,
+  "source_pop": "https://en.wikipedia.org/wiki/Broadcom_MASTERS"
+ },
+ "google-science-fair": {
+  "founded_year": 2011,
+  "A4_years_verified": 8,
+  "source_pop": "https://en.wikipedia.org/wiki/Google_Science_Fair"
+ },
+ "igem": {
+  "entrants_annual": 463,
+  "founded_year": 2003,
+  "source_pop": "https://en.wikipedia.org/wiki/IGEM_competition"
+ },
+ "international-brain-bee": {
+  "founded_year": 1999,
+  "A4_years_verified": 26,
+  "source_pop": "https://en.wikipedia.org/wiki/Brain_Bee"
+ },
+ "stockholm-junior-water-prize": {
+  "countries_participating": 30,
+  "entrants_annual": 10000,
+  "founded_year": 1995,
+  "A4_years_verified": 30,
+  "source_pop": "https://en.wikipedia.org/wiki/Stockholm_Junior_Water_Prize",
+  "claimed": true
+ },
+ "blue-ocean-entrepreneurship": {
+  "countries_participating": 173,
+  "entrants_annual": 23000,
+  "A4_years_verified": 6,
+  "source_pop": "https://blueoceancompetition.org/",
+  "claimed": true
+ },
+ "deca-icdc": {
+  "countries_participating": 12,
+  "entrants_annual": 23000,
+  "founded_year": 1946,
+  "source_pop": "https://en.wikipedia.org/wiki/DECA_(organization)",
+  "claimed": true
+ },
+ "congressional-app-challenge": {
+  "countries_participating": 1,
+  "entrants_annual": 11334,
+  "founded_year": 2013,
+  "source_pop": "https://en.wikipedia.org/wiki/Congressional_App_Challenge"
+ },
+ "scholastic-art-writing-awards": {
+  "countries_participating": 1,
+  "founded_year": 1923,
+  "source_pop": "https://en.wikipedia.org/wiki/Scholastic_Art_%26_Writing_Awards"
+ },
+ "mo-germany": {
+  "founded_year": 1961,
+  "entrants_annual": 200000,
+  "A4_years_verified": 36,
+  "source_pop": "https://de.wikipedia.org/wiki/Mathematik-Olympiade_in_Deutschland",
+  "claimed": true
+ },
+ "omm-mexico": {
+  "founded_year": 1987,
+  "A4_years_verified": 38,
+  "source_pop": "https://es.wikipedia.org/wiki/Olimpiada_Mexicana_de_Matem%C3%A1ticas"
+ },
+ "concours-general-france": {
+  "founded_year": 1747,
+  "entrants_annual": 19003,
+  "source_pop": "https://fr.wikipedia.org/wiki/Concours_g%C3%A9n%C3%A9ral"
+ },
+ "onm-romania": {
+  "founded_year": 1950,
+  "source_pop": "https://fabricatinro.ro/stiri/olimpiada-nationala-de-matematica-un-concurs-cu-origini-romanesti/"
+ },
+ "osn-indonesia": {
+  "founded_year": 2002,
+  "A4_years_verified": 24,
+  "source_pop": "https://en.wikipedia.org/wiki/Indonesia_National_Science_Olympiad"
+ },
+ "cowbellpedia-nigeria": {
+  "founded_year": 1998,
+  "A4_years_verified": 6,
+  "source_pop": "https://en.wikipedia.org/wiki/Cowbellpedia"
+ },
+ "bulgaria-national-mo": {
+  "founded_year": 1952,
+  "source_pop": "https://www.math.bas.bg/bcmi/ol.html"
+ },
+ "hmmt": {
+  "founded_year": 1998,
+  "A4_years_verified": 29,
+  "source_pop": "https://en.wikipedia.org/wiki/Harvard%E2%80%93MIT_Mathematics_Tournament"
+ },
+ "pumac": {
+  "founded_year": 2006,
+  "source_pop": "https://pumac.princeton.edu/"
+ },
+ "bmt-berkeley": {
+  "founded_year": 2011,
+  "entrants_annual": 4000,
+  "claimed": true,
+  "source_pop": "https://berkeley.mt/"
+ },
+ "smt-stanford": {
+  "founded_year": 1999,
+  "entrants_annual": 2000,
+  "claimed": true,
+  "source_pop": "https://www.stanfordmathtournament.org/"
+ },
+ "arml": {
+  "founded_year": 1976,
+  "entrants_annual": 1800,
+  "A4_years_verified": 51,
+  "source_pop": "https://en.wikipedia.org/wiki/American_Regions_Mathematics_League"
+ },
+ "purple-comet": {
+  "founded_year": 2003,
+  "entrants_annual": 12000,
+  "countries_participating": 80,
+  "claimed": true,
+  "source_pop": "https://purplecomet.org/information"
+ },
+ "math-prize-for-girls": {
+  "founded_year": 2009,
+  "A4_years_verified": 16,
+  "source_pop": "https://en.wikipedia.org/wiki/Math_Prize_for_Girls"
+ },
+ "moems": {
+  "founded_year": 1979,
+  "entrants_annual": 120000,
+  "countries_participating": 40,
+  "claimed": true,
+  "source_pop": "https://www.moems.org/"
+ },
+ "math-league": {
+  "founded_year": 1977,
+  "source_pop": "https://en.wikipedia.org/wiki/Math_League"
+ },
+ "noetic-learning-math-contest": {
+  "founded_year": 2007,
+  "entrants_annual": 35000,
+  "claimed": true,
+  "source_pop": "https://en.wikipedia.org/wiki/Noetic_Learning_math_contest"
+ }
+}

@@ -1,0 +1,376 @@
+{
+  "cowbellpedia-nigeria": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Guardian Nigeria, Vanguard News report annually as news, not PR",
+    "sources_anchor": [
+      "https://guardian.ng/tag/cowbellpedia/",
+      "https://www.vanguardngr.com/2017/08/cowbellpedia-building-capacity-via-tv-quiz-show/"
+    ]
+  },
+  "math-league": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "US local dailies routinely report school teams winning Math League",
+    "sources_anchor": [
+      "https://www.gwinnettdailypost.com/local/education/good-news-from-schools-gsmst-students-win-state-math-contest/article_e56cb36c-de0c-5750-8833-136fb8865d95.html",
+      "https://www.mainstreetdailynews.com/education/frazer-elementary-school-team-tops-math-league-competition"
+    ]
+  },
+  "noetic-learning-math-contest": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only vendor/tutoring-academy pages found, no independent press",
+    "sources_anchor": [
+      "https://www.noetic-learning.com/mathcontest/"
+    ]
+  },
+  "google-science-fair": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "TechCrunch covered finalists/editions 2012-2018 as tech news",
+    "sources_anchor": [
+      "https://techcrunch.com/2012/06/07/meet-the-top-15-finalists-in-googles-annual-science-fair"
+    ]
+  },
+  "simoc": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only SIMCC/tutoring-blog pages found, no independent newspaper coverage",
+    "sources_anchor": [
+      "https://simoc.simcc.org/"
+    ]
+  },
+  "amo-simcc": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found for SIMCC network events",
+    "sources_anchor": [
+      "https://amo.simcc.org/"
+    ]
+  },
+  "ijmo": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found for SIMCC network events",
+    "sources_anchor": [
+      "https://ijmo.asia/"
+    ]
+  },
+  "smkc": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found for SIMCC network events",
+    "sources_anchor": [
+      "https://smkc.simcc.org/"
+    ]
+  },
+  "vanda-science": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found for SIMCC network events",
+    "sources_anchor": [
+      "https://vanda.simcc.org/"
+    ]
+  },
+  "smc-smgf": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found for SIMCC network events",
+    "sources_anchor": [
+      "https://smc.simcc.org/"
+    ]
+  },
+  "ijio": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found for SIMCC network events",
+    "sources_anchor": [
+      "https://ijio.simcc.org/"
+    ]
+  },
+  "doka": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found for SIMCC network events",
+    "sources_anchor": [
+      "https://doka-math.org/"
+    ]
+  },
+  "steam-ahead": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found for SIMCC network events",
+    "sources_anchor": [
+      "https://steamahead.simcc.org/"
+    ]
+  },
+  "aimo": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "SCMP tutoring-industry feature does not name AIMO; no direct coverage",
+    "sources_anchor": [
+      "https://www.scmp.com/news/hong-kong/education/article/2149572/why-private-tutoring-such-big-deal-hong-kong"
+    ]
+  },
+  "wimo": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found naming WIMO specifically",
+    "sources_anchor": [
+      "https://www.worldimo.org/"
+    ]
+  },
+  "big-bay-bei": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found naming Big Bay Bei specifically",
+    "sources_anchor": [
+      "https://www.ocecsg.com/big-bay-bei1.html"
+    ]
+  },
+  "wmi": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Khaosod English, Nhan Dan report student teams' results as news",
+    "sources_anchor": [
+      "https://www.khaosodenglish.com/featured/2026/07/15/thai-students-win-32-awards-at-world-mathematics-invitational-2026-in-japan/",
+      "https://en.nhandan.vn/two-vietnamese-students-win-diamond-medals-at-2025-wmi-post151109.html"
+    ]
+  },
+  "wmtc": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Tehran Times, Qatar Tribune report results as news, not PR",
+    "sources_anchor": [
+      "https://www.tehrantimes.com/news/521631/Iranian-students-shine-at-World-Mathematics-Team-Championship",
+      "https://www.qatar-tribune.com/article/152329/latest-news/qatar-foundation-successfully-wraps-up-world-math-team-championship-2024"
+    ]
+  },
+  "itmc": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "VietnamPlus (state news agency) reports results as news",
+    "sources_anchor": [
+      "https://en.vietnamplus.vn/vietnamese-students-win-medals-at-intl-mathematics-contest-post280165.vnp"
+    ]
+  },
+  "ismc": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only organiser/tutoring-blog pages found, no independent press",
+    "sources_anchor": [
+      "https://eclatinstitute.sg/blog/International-Singapore-Mathematics-Competition"
+    ]
+  },
+  "copernicus-olympiad": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only school-website PR found (e.g. schoolofsaintanthony.edu.ph), no press",
+    "sources_anchor": [
+      "https://schoolofsaintanthony.edu.ph/blog-ssa/six-filipino-students-shine-at-6th-copernicus-olympiad-in-texas-usa"
+    ]
+  },
+  "kmc-malaysia": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No The Star/NST/Bernama coverage found, only organiser site",
+    "sources_anchor": [
+      "https://www.kangaroomath.com.my/"
+    ]
+  },
+  "phimo": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Sun.Star Davao (independent PH newspaper) reports PHIMO 2024 results as news",
+    "sources_anchor": [
+      "https://www.sunstar.com.ph/davao/2-students-from-sta-cruz-win-medals-in-math-olympiad"
+    ]
+  },
+  "kmnr": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Jawa Pos network (Padek) reports KMNR editions as local news",
+    "sources_anchor": [
+      "https://padek.jawapos.com/pendidikan/2365517716/kompetisi-matematika-nalaria-realistik-kmnr-ke-20-ajang-bergengsi-dimulai-hari-ini"
+    ]
+  },
+  "wmc-eunoia": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only international-school PR page (UNIS Hanoi) found, no press",
+    "sources_anchor": [
+      "https://www.unishanoi.org/about/calendar-news-and-publications/post-default/~board/news/post/unis-hanoi-at-the-world-mathematics-championships"
+    ]
+  },
+  "mmc-goa": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found for GOA network events",
+    "sources_anchor": [
+      "https://globalolympiadsacademy.com/mmc/"
+    ]
+  },
+  "pimso-goa": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found for GOA network events",
+    "sources_anchor": [
+      "https://globalolympiadsacademy.com/pimso/"
+    ]
+  },
+  "hxc-goa": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found for GOA network events",
+    "sources_anchor": [
+      "https://globalolympiadsacademy.com/hxc/"
+    ]
+  },
+  "simso-goa": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "No independent press found for GOA network events",
+    "sources_anchor": [
+      "https://globalolympiadsacademy.com/simso/"
+    ]
+  },
+  "unified-council-nstse": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Careers360 (independent Indian edu-news outlet) reports NSTSE results as news",
+    "sources_anchor": [
+      "https://news.careers360.com/nstse-online-exam-results-2025-out-for-class-1-10-download-on-unifiedcouncilorg/amp",
+      "https://news.careers360.com/nstse-result-2022-out-sara-kukreja-secures-first-rank/amp"
+    ]
+  },
+  "crest-mathematics-olympiad": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only vendor/olympiad-guide sites found, no independent press",
+    "sources_anchor": [
+      "https://www.crestolympiads.com"
+    ]
+  },
+  "crest-english-olympiad": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only vendor/olympiad-guide sites found, no independent press",
+    "sources_anchor": [
+      "https://www.crestolympiads.com"
+    ]
+  },
+  "indian-talent-olympiad": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only vendor/olympiad-guide sites found, no independent press",
+    "sources_anchor": [
+      "https://www.indiantalent.org"
+    ]
+  },
+  "humming-bird-olympiad": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only vendor/olympiad-guide sites found, no independent press",
+    "sources_anchor": [
+      "https://olympiads.co.in"
+    ]
+  },
+  "tio-the-international-olympiad": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only vendor/company-profile sites found, no independent press",
+    "sources_anchor": [
+      "https://www.theinternationalolympiad.com"
+    ]
+  },
+  "iymc": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only organiser/scholarship-listing sites found, no independent press",
+    "sources_anchor": [
+      "https://iymc.info"
+    ]
+  },
+  "global-olympiad-foundation": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only Facebook/organiser pages found; govt page found is for unrelated Hindi Olympiad Foundation",
+    "sources_anchor": [
+      "https://globalolympiad.com"
+    ]
+  },
+  "world-scholars-cup": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Gulf News reports regional Dubai tournament as news",
+    "sources_anchor": [
+      "https://gulfnews.com/news/uae/education/global-debating-tournament-in-dubai-1.2222917"
+    ]
+  },
+  "spelling-bee-of-china": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Sixth Tone (independent CN media) analysis; Rising Sun Newspapers (SA) reports World Cup",
+    "sources_anchor": [
+      "https://www.sixthtone.com/news/1001060/chinese-kids-swarm-to-english-spelling-bees",
+      "https://risingsunnewspapers.co.za/327653/history-made-as-inaugural-spelling-bee-world-cup-crowns-first-champions/"
+    ]
+  },
+  "asia-spelling-cup": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only china.org.cn (state-portal announcement) and organiser site found",
+    "sources_anchor": [
+      "http://www.china.org.cn/china/2017-09/22/content_41630688.htm"
+    ]
+  },
+  "scripps-national-spelling-bee": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Extensively covered by ESPN, major US newspapers annually (pre-existing anchor value)",
+    "sources_anchor": [
+      "https://www.spellingbee.com"
+    ]
+  },
+  "google-code-in": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "Y",
+    "A3_note": "Pragmatic Engineer (independent tech newsletter) analysed its 2020 closure",
+    "sources_anchor": [
+      "https://newsletter.pragmaticengineer.com/p/why-did-google-close-its-coding-competitions"
+    ]
+  },
+  "icas-unsw-janison": {
+    "A2_ministry_whitelist": [],
+    "A3_press_independent": "N",
+    "A3_note": "Only school-website PR and vendor pages found, no independent press",
+    "sources_anchor": [
+      "https://www.icasassessments.com"
+    ]
+  },
+  "_whitelists": {
+    "CN-MOE-2025": {
+      "url": "http://www.moe.gov.cn/srcsite/A29/202209/t20220929_665926.html",
+      "n_items": 44,
+      "matched_ids": [],
+      "note": "2022-2025 list is domestic PRC gov't/co-organised competitions (e.g. 全国青少年科技创新大赛, 全国中学生数学奥林匹克竞赛 run by CMO/CMS); none of the 43 privately-run foreign commercial contests appear on it. Full 44-name list captured via https://cloud.tencent.com.cn/developer/article/2335597"
+    },
+    "HK-EDB": {
+      "url": "https://www.edb.gov.hk/en/curriculum-development/curriculum-area/gifted/resources_and_support/competitions/international/index.html",
+      "n_items": 7,
+      "matched_ids": [],
+      "note": "EDB 'International Competitions' page lists only the official science IOs (IMO, IPhO, IChO, IBO, IJSO, IOI, IOM) that HK sends national teams to; none of the 43 items (AIMO/WIMO/Big Bay Bei/Hua Xia Cup/MMC etc.) are on it -- those are private commercial contests, not EDB-recognised."
+    },
+    "SG-MOE": {
+      "url": null,
+      "note": "No official MOE Singapore whitelist of recognised private/commercial competitions exists. MOE press releases only cover official student results at the government-run International Olympiads (IMO, IPhO, IBO, IChO, IJSO, IOI) and IYPT; MOE does not endorse SIMCC-network contests (SASMO/SIMOC/AMO/IJMO/SMKC/VANDA/SMC/IJIO/DOKA/STEAM AHEAD) or ISMC. Checked via https://www.moe.gov.sg/news/press-releases/20250827-singapore-students-win-18-gold-medals-17-silver-medals-3-bronze-medals-and-1-team-championship-in-this-years-international-olympiads-and-international-young-physicists-tournament"
+    },
+    "IN-CBSE": {
+      "url": "https://www.cbse.gov.in/cbsenew/list-of-circulars-related-to-student.html",
+      "n_items": null,
+      "matched_ids": [],
+      "note": "No CBSE/NCERT circular found (endorsing or warning) that specifically names SOF, Silverzone, Unified Council, CREST, Indian Talent Olympiad, Humming Bird, or GOF. All are privately run and marketed directly to schools; CBSE circulars checked cover unrelated topics (affiliation, commercial-activity-on-premises warnings, exam scheduling)."
+    }
+  }
+}
