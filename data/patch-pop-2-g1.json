@@ -1,0 +1,112 @@
+{
+  "youngarts": {
+    "entrants_annual": 13000,
+    "founded_year": 1981,
+    "source_pop": "https://youngarts.org/faq/",
+    "claimed": true
+  },
+  "john-locke-essay-competition": {
+    "countries_participating": 191,
+    "entrants_annual": 63000,
+    "source_pop": "https://finance.yahoo.com/news/student-york-triumphs-international-essay-151500318.html",
+    "claimed": true
+  },
+  "harvard-worldmun": {
+    "countries_participating": 110,
+    "entrants_annual": 2000,
+    "founded_year": 1992,
+    "source_pop": "https://www.worldmun.org/welcome",
+    "claimed": true
+  },
+  "world-schools-debating-championships": {
+    "countries_participating": 59,
+    "entrants_annual": 550,
+    "founded_year": 1988,
+    "source_pop": "https://pancanal.com/en/panama-canal-hosts-the-2025-world-schools-debating-championship/"
+  },
+  "nsda-nationals": {
+    "entrants_annual": 6700,
+    "founded_year": 1925,
+    "source_pop": "https://www.aralia.com/helpful-information/guide-to-the-nsda-nationals/"
+  },
+  "f-ma-usapho": {
+    "entrants_annual": 6682,
+    "founded_year": 1986,
+    "source_pop": "https://physolympacademy.com/what-is-the-fma-exam-usapho-guide/"
+  },
+  "physics-bowl": {
+    "countries_participating": 24,
+    "entrants_annual": 12725,
+    "founded_year": 1985,
+    "source_pop": "https://www.aapt.org/Programs/PhysicsBowl/upload/PB-Statistics-Intro-25-2.pdf"
+  },
+  "physics-cup": {
+    "countries_participating": 100,
+    "entrants_annual": 1696,
+    "founded_year": 2013,
+    "source_pop": "https://physicscup.ee/about/"
+  },
+  "usnco": {
+    "entrants_annual": 10000,
+    "founded_year": 1984,
+    "source_pop": "https://en.wikipedia.org/wiki/United_States_National_Chemistry_Olympiad"
+  },
+  "usabo": {
+    "entrants_annual": 12000,
+    "founded_year": 2002,
+    "source_pop": "https://usabo-trc.org/",
+    "claimed": true
+  },
+  "big-bang-fair-uk": {
+    "entrants_annual": 16000,
+    "founded_year": 2009,
+    "source_pop": "https://www.thebigbang.org.uk/news/inspire-the-next-generation-with-the-big-bang-fair/",
+    "claimed": true
+  },
+  "crest-awards-uk": {
+    "entrants_annual": 30000,
+    "founded_year": 1986,
+    "source_pop": "https://www.britishscienceassociation.org/News/crest30",
+    "claimed": true
+  },
+  "cambridge-chemistry-challenge": {
+    "entrants_annual": 10000,
+    "source_pop": "https://outreach.ch.cam.ac.uk/cambridge-chemistry-challenge-c3l6"
+  },
+  "oriel-college-oxford-essay-competition": {
+    "entrants_annual": 200,
+    "founded_year": 2022,
+    "source_pop": "https://www.oriel.ox.ac.uk/news/oriel-college-awards-2026-rex-nettleford-essay-prize/",
+    "claimed": true
+  },
+  "lloyd-davies-philosophy-prize": {
+    "entrants_annual": 100,
+    "founded_year": 2006,
+    "source_pop": "https://production.oriel.ox.ac.uk/study-us/schools-liaison/lloyd-davies-philosophy-prize",
+    "claimed": true
+  },
+  "sasmo": {
+    "countries_participating": 52,
+    "entrants_annual": 61000,
+    "founded_year": 2006,
+    "source_pop": "https://simcc.org/sasmo/",
+    "claimed": true
+  },
+  "simoc": {
+    "countries_participating": 25,
+    "entrants_annual": 2000,
+    "founded_year": 2015,
+    "source_pop": "https://simoc.simcc.org/simoc-past-year-results/",
+    "claimed": true
+  },
+  "amo-simcc": {
+    "countries_participating": 35,
+    "source_pop": "https://simcc.org/local-tier-3-contest-amo-american-mathematics-olympiad/",
+    "claimed": true
+  },
+  "ijmo": {
+    "countries_participating": 24,
+    "source_pop": "https://amsliphil.blogspot.com/2024/12/international-junior-math-olympiad-ijmo.html",
+    "claimed": true
+  }
+}

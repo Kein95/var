@@ -1,0 +1,461 @@
+{
+ "n": 193,
+ "A1": {
+  "n_Y": 70,
+  "n_N": 34,
+  "auc_risk": 0.946,
+  "auc_1rule_private": 0.794,
+  "auc_feemodel_only": 0.845,
+  "auc_risk_minus_orgtype": 0.929,
+  "auc_risk_nonfederation_only": 0.921,
+  "n_Y_nonfederation": 46,
+  "mean_risk_Y": 12.6,
+  "mean_risk_N": 40.1,
+  "cred_band_Y": {
+   "C-Mid": 14,
+   "C-High": 56
+  },
+  "cred_band_N": {
+   "C-High": 3,
+   "C-Mid": 15,
+   "C-Low": 16
+  }
+ },
+ "A2": {
+  "n_checked": 103,
+  "n_listed": 23,
+  "n_empty": 80,
+  "n_affiliated_only": 2,
+  "auc_risk": 0.918,
+  "tier_listed": {
+   "A": 11,
+   "S": 8,
+   "B": 2,
+   "B-": 2
+  },
+  "tier_empty": {
+   "S": 6,
+   "B": 9,
+   "B+": 7,
+   "B-": 9,
+   "C-": 16,
+   "C": 6,
+   "D": 24,
+   "A": 3
+  },
+  "jurisdictions": {
+   "VN-MOET": 14,
+   "VN-SoGD-HaNoi": 3,
+   "CN-MOE-approved": 1,
+   "HK-EDB": 1,
+   "BR-MEC": 1,
+   "PL-MEN": 1,
+   "DE-BMBF": 1,
+   "FR-MEN": 1,
+   "ID-MOE": 1,
+   "VN-SoGD-HCM": 1,
+   "VN-MOET-affiliated": 1
+  }
+ },
+ "A3": {
+  "n_checked": 96,
+  "n_Y": 39,
+  "n_PN": 57,
+  "auc_risk": 0.727,
+  "tier_Y": {
+   "A": 7,
+   "S": 10,
+   "C-": 3,
+   "B-": 4,
+   "C": 3,
+   "D": 5,
+   "B+": 2,
+   "B": 5
+  },
+  "tier_PN": {
+   "S": 4,
+   "B": 5,
+   "B+": 5,
+   "B-": 7,
+   "C-": 13,
+   "C": 3,
+   "D": 18,
+   "A": 2
+  }
+ },
+ "A3_kind": {
+  "n_tagged": 37,
+  "kinds": {
+   "coverage": 32,
+   "investigative": 5
+  },
+  "auc_risk_investigative_vs_rest": 0.366,
+  "tier_investigative": {
+   "B+": 1,
+   "D": 1,
+   "B": 2,
+   "B-": 1
+  }
+ },
+ "sensitivity_no_unknown_penalty": {
+  "auc_A1": 0.943,
+  "rank_spearman_vs_full": null
+ },
+ "tier_by_org": {
+  "S": {
+   "federation": 13,
+   "nonprofit": 6,
+   "university": 1
+  },
+  "A": {
+   "federation": 11,
+   "nonprofit": 43,
+   "government": 15
+  },
+  "A-": {
+   "nonprofit": 3
+  },
+  "B+": {
+   "nonprofit": 13
+  },
+  "B": {
+   "university": 2,
+   "government": 1,
+   "nonprofit": 9,
+   "private": 7
+  },
+  "B-": {
+   "nonprofit": 7,
+   "private": 8,
+   "university": 6,
+   "government": 2
+  },
+  "C": {
+   "private": 5,
+   "opaque": 1
+  },
+  "C-": {
+   "private": 16
+  },
+  "D": {
+   "private": 21,
+   "opaque": 3
+  }
+ },
+ "networks": {
+  "SIMCC": {
+   "n": 11,
+   "mean_risk": 49.6,
+   "tiers": {
+    "C": 1,
+    "C-": 4,
+    "B": 2,
+    "B-": 2,
+    "D": 2
+   },
+   "vn_active": 2
+  },
+  "OCEC": {
+   "n": 6,
+   "mean_risk": 51.8,
+   "tiers": {
+    "C-": 3,
+    "B-": 1,
+    "D": 2
+   },
+   "vn_active": 3
+  },
+  "Global Olympiads Academy (GOA)": {
+   "n": 5,
+   "mean_risk": 69.0,
+   "tiers": {
+    "D": 3,
+    "C": 1,
+    "C-": 1
+   },
+   "vn_active": 1
+  },
+  "UKMT": {
+   "n": 4,
+   "mean_risk": 32.2,
+   "tiers": {
+    "B-": 2,
+    "A": 2
+   },
+   "vn_active": 0
+  },
+  "Kangaroo": {
+   "n": 4,
+   "mean_risk": 48.5,
+   "tiers": {
+    "B+": 1,
+    "C-": 1,
+    "C": 1,
+    "D": 1
+   },
+   "vn_active": 3
+  },
+  "SOF": {
+   "n": 4,
+   "mean_risk": 29.0,
+   "tiers": {
+    "B+": 4
+   },
+   "vn_active": 4
+  },
+  "MAA": {
+   "n": 3,
+   "mean_risk": 12.7,
+   "tiers": {
+    "A": 3
+   },
+   "vn_active": 0
+  },
+  "Silverzone": {
+   "n": 3,
+   "mean_risk": 25.0,
+   "tiers": {
+    "B": 3
+   },
+   "vn_active": 0
+  },
+  "VioEdu/Violympic (FPT)": {
+   "n": 3,
+   "mean_risk": 49.0,
+   "tiers": {
+    "B-": 1,
+    "B": 1,
+    "D": 1
+   },
+   "vn_active": 3
+  },
+  "CMS": {
+   "n": 2,
+   "mean_risk": 15.5,
+   "tiers": {
+    "A": 2
+   },
+   "vn_active": 0
+  },
+  "Chinese Mathematical Society": {
+   "n": 2,
+   "mean_risk": 17.5,
+   "tiers": {
+    "A": 2
+   },
+   "vn_active": 0
+  },
+  "HBCSE": {
+   "n": 2,
+   "mean_risk": 15.0,
+   "tiers": {
+    "A": 2
+   },
+   "vn_active": 0
+  },
+  "Bildung & Begabung": {
+   "n": 2,
+   "mean_risk": 17.0,
+   "tiers": {
+    "A": 2
+   },
+   "vn_active": 0
+  },
+  "Society for Science": {
+   "n": 2,
+   "mean_risk": 12.0,
+   "tiers": {
+    "A": 2
+   },
+   "vn_active": 0
+  },
+  "Chiu Chang": {
+   "n": 2,
+   "mean_risk": 29.5,
+   "tiers": {
+    "B+": 1,
+    "B-": 1
+   },
+   "vn_active": 1
+  },
+  "CREST": {
+   "n": 2,
+   "mean_risk": 63.0,
+   "tiers": {
+    "C-": 2
+   },
+   "vn_active": 0
+  },
+  "Trạng Nguyên (trangnguyen.edu.vn)": {
+   "n": 2,
+   "mean_risk": 42.5,
+   "tiers": {
+    "B-": 1,
+    "D": 1
+   },
+   "vn_active": 2
+  },
+  "AMT": {
+   "n": 1,
+   "mean_risk": 25.0,
+   "tiers": {
+    "B+": 1
+   },
+   "vn_active": 0
+  },
+  "SMS": {
+   "n": 1,
+   "mean_risk": 25.0,
+   "tiers": {
+    "A": 1
+   },
+   "vn_active": 0
+  },
+  "Edmicro": {
+   "n": 1,
+   "mean_risk": 29.0,
+   "tiers": {
+    "B+": 1
+   },
+   "vn_active": 1
+  },
+  "Kangaroo (Association Kangourou Sans Frontieres)": {
+   "n": 1,
+   "mean_risk": 29.0,
+   "tiers": {
+    "B+": 1
+   },
+   "vn_active": 0
+  },
+  "Unified Council": {
+   "n": 1,
+   "mean_risk": 41.0,
+   "tiers": {
+    "B-": 1
+   },
+   "vn_active": 0
+  },
+  "Humming Bird": {
+   "n": 1,
+   "mean_risk": 51.0,
+   "tiers": {
+    "C-": 1
+   },
+   "vn_active": 0
+  },
+  "DemiDec": {
+   "n": 1,
+   "mean_risk": 46.0,
+   "tiers": {
+    "C": 1
+   },
+   "vn_active": 0
+  },
+  "ETS/IIG": {
+   "n": 1,
+   "mean_risk": 47.0,
+   "tiers": {
+    "D": 1
+   },
+   "vn_active": 1
+  },
+  "EQuest/iSMART": {
+   "n": 1,
+   "mean_risk": 29.0,
+   "tiers": {
+    "B": 1
+   },
+   "vn_active": 1
+  }
+ },
+ "VN": {
+  "n": 53,
+  "tiers": {
+   "A": 8,
+   "S": 14,
+   "B": 4,
+   "B+": 7,
+   "C": 3,
+   "C-": 3,
+   "D": 9,
+   "B-": 5
+  },
+  "by_org": {
+   "federation": 14,
+   "nonprofit": 14,
+   "university": 1,
+   "private": 17,
+   "government": 6,
+   "opaque": 1
+  },
+  "by_subject": {
+   "math": 19,
+   "physics": 3,
+   "chemistry": 1,
+   "biology": 1,
+   "informatics": 5,
+   "astronomy": 1,
+   "science-multi": 4,
+   "earth-science": 1,
+   "languages": 3,
+   "english": 8,
+   "multi-academic": 5,
+   "other": 2
+  },
+  "org_country": {
+   "null": 16,
+   "SK": 1,
+   "US": 1,
+   "SG": 3,
+   "IR": 1,
+   "LT": 1,
+   "HK": 4,
+   "TW": 1,
+   "VN": 18,
+   "FR": 1,
+   "MY": 1,
+   "IN": 4,
+   "IE": 1
+  },
+  "fee_model": {
+   "free": 18,
+   "entry": 18,
+   "travel": 3,
+   "null": 14
+  },
+  "A2_VN_MOET": [
+   "imo",
+   "ipho",
+   "icho",
+   "ibo",
+   "ioi",
+   "ioaa",
+   "ijso",
+   "apmo",
+   "apio-informatics",
+   "apho-physics",
+   "hsg-quoc-gia",
+   "hoi-thi-tin-hoc-tre",
+   "violympic",
+   "olympic-30-4",
+   "homc",
+   "trang-nguyen-tieng-viet",
+   "vio-global-champion",
+   "veo-vietnam-economics-olympiad"
+  ]
+ },
+ "completeness_pct": {
+  "countries_participating": 46,
+  "entrants_annual": 35,
+  "A4_years_verified": 82,
+  "founded_year": 82,
+  "award_rate_pct": 15,
+  "jury_published": 53,
+  "results_archive": 75,
+  "fee_usd": 26,
+  "A2_ministry_whitelist": 53,
+  "A3_press_independent": 50,
+  "A1_federation": 54
+ },
+ "claimed_pop_values": 62
+}

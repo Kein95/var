@@ -1,0 +1,92 @@
+{
+  "copernicus-olympiad": {
+    "countries_participating": 54,
+    "founded_year": 2020,
+    "source_pop": "https://www.worldolympiadsnetwork.org/olympiad/copernicus-olympiad/",
+    "claimed": true
+  },
+  "ikmc": {
+    "countries_participating": 84,
+    "founded_year": 1991,
+    "source_pop": "https://en.wikipedia.org/wiki/Mathematical_Kangaroo",
+    "claimed": false
+  },
+  "kmc-malaysia": {
+    "entrants_annual": 115000,
+    "founded_year": 2013,
+    "source_pop": "https://www.kangaroomath.com.my/",
+    "claimed": true
+  },
+  "kmnr": {
+    "entrants_annual": 65000,
+    "founded_year": 2006,
+    "source_pop": "https://read1bogorplus.com/blog/read/babak-penyisihan-kmnr-21-jadi-magnet-nasional-65-ribu-peserta-dari-14-provinsi-adu-nalar-matematika",
+    "claimed": true
+  },
+  "wmc-eunoia": {
+    "countries_participating": 22,
+    "founded_year": 2001,
+    "source_pop": "https://wmc.app/",
+    "claimed": true
+  },
+  "asmo-goa": {
+    "countries_participating": 12,
+    "entrants_annual": 110000,
+    "founded_year": 2016,
+    "source_pop": "https://globalolympiadsacademy.com/asmo/",
+    "claimed": true
+  },
+  "hxc-goa": {
+    "countries_participating": 7,
+    "founded_year": 2008,
+    "source_pop": "https://globalolympiadsacademy.com/hxc/",
+    "claimed": true
+  },
+  "sof-nso": {
+    "countries_participating": 72,
+    "founded_year": 1997,
+    "source_pop": "https://sofworld.org",
+    "claimed": true
+  },
+  "sof-imo-india": {
+    "countries_participating": 72,
+    "founded_year": 1997,
+    "source_pop": "https://sofworld.org/imo",
+    "claimed": true
+  },
+  "sof-ieo": {
+    "countries_participating": 72,
+    "founded_year": 1997,
+    "source_pop": "https://sofworld.org/ieo",
+    "claimed": true
+  },
+  "sof-igko": {
+    "countries_participating": 72,
+    "founded_year": 1997,
+    "source_pop": "https://sofworld.org/igko",
+    "claimed": true
+  },
+  "silverzone-iom": {
+    "countries_participating": 45,
+    "founded_year": 2002,
+    "source_pop": "https://www.silverzone.org/aboutus",
+    "claimed": true
+  },
+  "silverzone-ioel": {
+    "countries_participating": 45,
+    "founded_year": 2002,
+    "source_pop": "https://www.silverzone.org/aboutus",
+    "claimed": true
+  },
+  "silverzone-ios": {
+    "countries_participating": 45,
+    "founded_year": 2002,
+    "source_pop": "https://www.silverzone.org/aboutus",
+    "claimed": true
+  },
+  "unified-council-nstse": {
+    "founded_year": 1998,
+    "source_pop": "https://www.unifiedcouncil.com/about.html",
+    "claimed": true
+  }
+}

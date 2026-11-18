@@ -1,0 +1,117 @@
+{
+  "first-robotics-competition": {
+    "countries_participating": 30,
+    "entrants_annual": 92525,
+    "founded_year": 1992,
+    "source_pop": "https://en.wikipedia.org/wiki/FIRST_Robotics_Competition",
+    "claimed": false
+  },
+  "first-tech-challenge": {
+    "entrants_annual": 109000,
+    "founded_year": 2005,
+    "source_pop": "https://en.wikipedia.org/wiki/FIRST_Tech_Challenge",
+    "claimed": false
+  },
+  "vex-robotics-competition": {
+    "countries_participating": 50,
+    "founded_year": 2007,
+    "source_pop": "https://en.wikipedia.org/wiki/VEX_Robotics_Competition",
+    "claimed": true
+  },
+  "robocup-junior": {
+    "founded_year": 2000,
+    "A4_years_verified": 23,
+    "source_pop": "https://en.wikipedia.org/wiki/RoboCup_Junior",
+    "claimed": false
+  },
+  "google-code-in": {
+    "entrants_annual": 3566,
+    "founded_year": 2010,
+    "A4_years_verified": 10,
+    "source_pop": "https://en.wikipedia.org/wiki/Google_Code-in",
+    "claimed": false
+  },
+  "acsl-american-computer-science-league": {
+    "founded_year": 1978,
+    "source_pop": "https://en.wikipedia.org/wiki/American_Computer_Science_League",
+    "claimed": false
+  },
+  "icas-unsw-janison": {
+    "countries_participating": 41,
+    "founded_year": 1981,
+    "source_pop": "https://www.icasassessments.com/about-us/",
+    "claimed": true
+  },
+  "toefl-junior-primary-challenge-vn": {
+    "founded_year": 2013,
+    "source_pop": "https://iigvietnam.com/toefl-junior/",
+    "claimed": true
+  },
+  "hsg-quoc-gia": {
+    "countries_participating": 1,
+    "entrants_annual": 6482,
+    "founded_year": 2001,
+    "source_pop": "https://vi.wikipedia.org/wiki/K%E1%BB%B3_thi_ch%E1%BB%8Dn_h%E1%BB%8Dc_sinh_gi%E1%BB%8Fi_qu%E1%BB%91c_gia_trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng",
+    "claimed": false
+  },
+  "visef": {
+    "founded_year": 2013,
+    "source_pop": "https://vi.wikipedia.org/wiki/Cu%E1%BB%99c_thi_khoa_h%E1%BB%8Dc_k%E1%BB%B9_thu%E1%BA%ADt_c%E1%BA%A5p_qu%E1%BB%91c_gia_(Vi%E1%BB%87t_Nam)",
+    "claimed": false
+  },
+  "hoi-thi-tin-hoc-tre": {
+    "entrants_annual": 1718,
+    "founded_year": 1995,
+    "source_pop": "https://tainangviet.vn/vong-khu-vuc-hoi-thi-tin-hoc-tre-toan-quoc-nam-2024-ghi-nhan-so-luong-thi-sinh-ky-luc-dar6122/",
+    "claimed": false
+  },
+  "ioe-olympic-tieng-anh": {
+    "founded_year": 2010,
+    "source_pop": "https://ioe.vn/gioi-thieu",
+    "claimed": true
+  },
+  "violympic": {
+    "founded_year": 2008,
+    "source_pop": "https://vi.wikipedia.org/wiki/Violympic",
+    "claimed": false
+  },
+  "olympic-30-4": {
+    "countries_participating": 1,
+    "founded_year": 1995,
+    "A4_years_verified": 28,
+    "source_pop": "https://vi.wikipedia.org/wiki/Cu%E1%BB%99c_thi_Olympic_truy%E1%BB%81n_th%E1%BB%91ng_30_th%C3%A1ng_4",
+    "claimed": false
+  },
+  "homc": {
+    "countries_participating": 14,
+    "entrants_annual": 600,
+    "founded_year": 2004,
+    "source_pop": "https://en.vietnamplus.vn/hanoi-math-contest-wraps-up-post149564.vnp",
+    "claimed": false
+  },
+  "trai-he-hung-vuong": {
+    "entrants_annual": 2189,
+    "founded_year": 2005,
+    "source_pop": "https://baophutho.vn/be-mac-trai-he-hung-vuong-lan-thu-xix-nam-2025-237577.htm",
+    "claimed": false
+  },
+  "duong-len-dinh-olympia": {
+    "countries_participating": 1,
+    "entrants_annual": 144,
+    "founded_year": 1999,
+    "A4_years_verified": 26,
+    "source_pop": "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_l%C3%AAn_%C4%91%E1%BB%89nh_Olympia",
+    "claimed": false
+  },
+  "trang-nguyen-toan-tai": {
+    "founded_year": 2023,
+    "source_pop": "https://trangnguyen.edu.vn/tin-tuc/thong-cao-bao-chi-trang-nguyen-ra-mat-phien-ban-moi-4.0-213",
+    "claimed": true
+  },
+  "dau-truong-toan-hoc-vioedu": {
+    "entrants_annual": 110000,
+    "founded_year": 2021,
+    "source_pop": "https://vnexpress.net/giao-duc/dau-truong-toan-hoc",
+    "claimed": false
+  }
+}

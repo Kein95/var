@@ -1,0 +1,50 @@
+{
+  "olympic-toan-tuoi-tho": {
+    "founded_year": 2005,
+    "entrants_annual": 20000,
+    "source_pop": "https://vnexpress.net/hon-20-000-hoc-sinh-thi-olympic-toan-tuoi-tho-online-5078628.html"
+  },
+  "vio-global-champion": {
+    "founded_year": 2025,
+    "source_pop": "https://tintuc.vio.edu.vn/chinh-thuc-ra-mat-san-choi-toan-hoc-quoc-te-vio-global-champion/",
+    "claimed": true
+  },
+  "english-champion": {
+    "founded_year": 2013,
+    "entrants_annual": 71000,
+    "source_pop": "https://vietnamnet.vn/71-000-hoc-sinh-ismart-tranh-tai-tai-cuoc-thi-english-champion-2292423.html"
+  },
+  "eov-english-olympics-vietnam": {
+    "founded_year": 2019,
+    "source_pop": "https://ieltsvietnam.edu.vn/cuoc-thi-english-olympics-of-vietnam/"
+  },
+  "veo-vietnam-economics-olympiad": {
+    "founded_year": 2021,
+    "source_pop": "https://giaoduc.net.vn/hang-nghin-thi-sinh-dang-ky-tham-gia-ky-thi-olympic-kinh-te-viet-nam-veo-2025-post251671.gd"
+  },
+  "myts-vietnam": {
+    "founded_year": 2016,
+    "source_pop": "https://www.tainangviet.vn/ky-thi-tim-kiem-tai-nang-toan-hoc-tre-lan-thu-4-nam-2019-myts-2019-dar2881/"
+  },
+  "vifotec-sang-tao-ttnd": {
+    "founded_year": 2004,
+    "source_pop": "https://www.vifotec.com.vn/tin-tc/tin-vifotec/310-2022-06-20-02-33-24.html"
+  },
+  "aplo-vn": {
+    "founded_year": 2019,
+    "source_pop": "https://www.rice-ins.com/chuong-trinh-trai-nghiem-iot/post/16294/olympic-ngon-ngu-hoc-chau-a-thai-binh-duong-aplo-2022.html"
+  },
+  "wico-vn": {
+    "founded_year": 2012,
+    "countries_participating": 30,
+    "source_pop": "https://www.rice-ins.com/tin-tuc/post/16305/team-rice-dat-thanh-tich-xuat-sac-tai-cuoc-thi-olympic-phat-minh-va-sang-che-the-gioi-wico.html"
+  },
+  "ipitex-vn": {
+    "countries_participating": 30,
+    "source_pop": "https://baolaocai.vn/hoc-sinh-lao-cai-gianh-2-huy-chuong-vang-tai-cuoc-thi-quoc-te-ve-so-huu-tri-tue-sang-che-doi-moi-va-cong-nghe-tai-bangkok-thai-lan-ipitex-post397114.html"
+  },
+  "iklc-vn": {
+    "founded_year": 2022,
+    "source_pop": "https://www.rice-ins.com/ki-thi-trong-nuoc/post/16295/ky-thi-tieng-anh-quoc-te-kangaroo-iklc.html"
+  }
+}

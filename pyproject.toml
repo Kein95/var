@@ -1,0 +1,44 @@
+[project]
+name = "var-rating"
+version = "1.2.0"
+description = "VAR: Testing Agent Invariance in Third-Party AI Assessment for Smart Cities (RIVF 2026) - reference implementation"
+readme = "README.md"
+license = { text = "MIT (code), CC BY 4.0 (data, text)" }
+requires-python = ">=3.10"
+authors = [{ name = "Kien Ho Trung" }]
+dependencies = []
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.8"]
+xlsx = ["openpyxl>=3.1"]
+
+[project.urls]
+Repository = "https://github.com/Kein95/var"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/var_rating"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "matplotlib>=3.8"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+extend-exclude = ["case-studies"]  # released evidence, kept as captured
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4"]
+# the scorer is frozen at manual v1.2: its compact one-line style (`if x: y`, `a; b`, named lambdas,
+# dict() calls) stays as reviewed rather than be reformatted
+ignore = ["E501", "E701", "E702", "E731", "C408"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["var_rating"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"

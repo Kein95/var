@@ -1,0 +1,420 @@
+{
+ "imo": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "ipho": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "icho": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "ibo": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "ioi": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "ioaa": {
+  "flags": null,
+  "flags_checked": false
+ },
+ "ijso": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "ieso": {
+  "flags": null,
+  "flags_checked": false
+ },
+ "iol-linguistics": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "egmo": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "apmo": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "apio-informatics": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "apho-physics": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "iypt": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "hsg-quoc-gia": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "hoi-thi-tin-hoc-tre": {
+  "flags": [
+   "award-as-kpi"
+  ],
+  "flags_evidence": {
+   "award-as-kpi": {
+    "url": "https://tinhoctre.vn/",
+    "quote": "thành tích tốt về tin học"
+   }
+  },
+  "flags_checked": true
+ },
+ "olympic-30-4": {
+  "flags": [
+   "award-as-kpi"
+  ],
+  "flags_evidence": {
+   "award-as-kpi": {
+    "url": "https://vi.wikipedia.org/wiki/Cu%E1%BB%99c_thi_Olympic_truy%E1%BB%81n_th%E1%BB%91ng_30_th%C3%A1ng_4",
+    "quote": "thành tích của nhà trường"
+   }
+  },
+  "flags_checked": true
+ },
+ "trai-he-hung-vuong": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "olympic-toan-tuoi-tho": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "veo-vietnam-economics-olympiad": {
+  "flags": [
+   "fee-via-school",
+   "child-data-no-consent"
+  ],
+  "flags_evidence": {
+   "fee-via-school": {
+    "url": "https://www.veo.edu.vn/",
+    "quote": "VEO-Tên trường-Quận/Huyện-Tỉnh/Thành phố-Số điện thoại trưởng đoàn"
+   },
+   "child-data-no-consent": {
+    "url": "https://www.veo.edu.vn/",
+    "quote": "VEO-Họ và tên-Ngày tháng năm sinh-Số điện thoại phụ huynh"
+   }
+  },
+  "flags_checked": true
+ },
+ "icpc": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "apmops": {
+  "flags": [
+   "fee-via-school",
+   "no-refund-terms"
+  ],
+  "flags_evidence": {
+   "fee-via-school": {
+    "url": "https://apmops.hci.edu.sg/details/online-apmops-round-1",
+    "quote": "Schools will be invoiced based on the actual number of participants"
+   },
+   "no-refund-terms": {
+    "url": "https://apmops.hci.edu.sg/details/online-apmops-round-1",
+    "quote": "No cancellation or withdrawal is allowed. Registration fees are strictly non-refundable."
+   }
+  },
+  "flags_checked": true
+ },
+ "igo-geometry": {
+  "flags": [
+   "child-data-no-consent"
+  ],
+  "flags_evidence": {
+   "child-data-no-consent": {
+    "url": "https://igo-official.com/?page_id=3375",
+    "quote": "The IGO organization committee may ask for documents from the individual participants regarding their identity or school grade."
+   }
+  },
+  "flags_checked": true
+ },
+ "bebras-international": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "imas": {
+  "flags": [
+   "no-refund-terms"
+  ],
+  "flags_evidence": {
+   "no-refund-terms": {
+    "url": "https://imas.ieg.vn/",
+    "quote": "không hoàn lại lệ phí dưới mọi hình thức"
+   }
+  },
+  "flags_checked": true
+ },
+ "ikmc": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "sof-nso": {
+  "flags": [
+   "fee-via-school"
+  ],
+  "flags_evidence": {
+   "fee-via-school": {
+    "url": "https://sofworld.org/registration-fee",
+    "quote": "Schools may add up to INR 30 per Olympiad for teacher honorariums and related expenses"
+   }
+  },
+  "flags_checked": true
+ },
+ "sof-imo-india": {
+  "flags": [
+   "fee-via-school"
+  ],
+  "flags_evidence": {
+   "fee-via-school": {
+    "url": "https://sofworld.org/registration-fee",
+    "quote": "Schools may add up to INR 30 per Olympiad for teacher honorariums and related expenses"
+   }
+  },
+  "flags_checked": true
+ },
+ "sof-ieo": {
+  "flags": [
+   "fee-via-school"
+  ],
+  "flags_evidence": {
+   "fee-via-school": {
+    "url": "https://sofworld.org/registration-fee",
+    "quote": "Schools may add up to INR 30 per Olympiad for teacher honorariums and related expenses"
+   }
+  },
+  "flags_checked": true
+ },
+ "sof-igko": {
+  "flags": [
+   "fee-via-school"
+  ],
+  "flags_evidence": {
+   "fee-via-school": {
+    "url": "https://sofworld.org/registration-fee",
+    "quote": "Schools may add up to INR 30 per Olympiad for teacher honorariums and related expenses"
+   }
+  },
+  "flags_checked": true
+ },
+ "hippo-english-olympiad": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "english-champion": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "sasmo": {
+  "flags": null,
+  "flags_checked": false
+ },
+ "hkimo": {
+  "flags": null,
+  "flags_checked": false
+ },
+ "hkiso": {
+  "flags": null,
+  "flags_checked": false
+ },
+ "timo": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "seamo": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "fmo": {
+  "flags": [
+   "no-refund-terms",
+   "intl-claim-unverifiable"
+  ],
+  "flags_evidence": {
+   "no-refund-terms": {
+    "url": "https://giaoduc.net.vn/fermat-education-va-mang-luoi-ky-thi-gan-voi-tu-quoc-te-olympic-co-thu-phi-tham-du-post254904.gd",
+    "quote": "Lệ phí thi sau khi đã đăng ký chỉ được hoàn lại nếu thí sinh không tham dự Kỳ thi do vấn đề"
+   },
+   "intl-claim-unverifiable": {
+    "url": "https://sites.google.com/view/fmovietnam/home",
+    "quote": "an authorized Vietnamese organization responsible for many international Olympiad competitions"
+   }
+  },
+  "flags_checked": true
+ },
+ "asmo-goa": {
+  "flags": [
+   "no-refund-terms"
+  ],
+  "flags_evidence": {
+   "no-refund-terms": {
+    "url": "https://globalolympiadsacademy.com/refund-policy/",
+    "quote": "no refund request be honoured in case of inability to participate"
+   }
+  },
+  "flags_checked": true
+ },
+ "kgl-kangaroo-global-linguistics": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "toefl-junior-primary-challenge-vn": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "ioe-olympic-tieng-anh": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "violympic": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "homc": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "trang-nguyen-tieng-viet": {
+  "flags": [
+   "no-refund-terms"
+  ],
+  "flags_evidence": {
+   "no-refund-terms": {
+    "url": "https://trangnguyen.edu.vn/dieu-khoan-su-dung",
+    "quote": "đều không được hoàn trả phí từ hệ thống trong mọi trường hợp"
+   }
+  },
+  "flags_checked": true
+ },
+ "trang-nguyen-toan-tai": {
+  "flags": [
+   "no-refund-terms"
+  ],
+  "flags_evidence": {
+   "no-refund-terms": {
+    "url": "https://trangnguyen.edu.vn/dieu-khoan-su-dung",
+    "quote": "đều không được hoàn trả phí từ hệ thống trong mọi trường hợp"
+   }
+  },
+  "flags_checked": true
+ },
+ "dau-truong-toan-hoc-vioedu": {
+  "flags": [
+   "no-refund-terms"
+  ],
+  "flags_evidence": {
+   "no-refund-terms": {
+    "url": "https://tintuc.vio.edu.vn/chinh-sach-bao-hanh-va-hoan-tra-hang/",
+    "quote": "bạn sẽ không được hủy, thay đổi hoặc hoàn tiền trong bất kỳ trường hợp nào"
+   }
+  },
+  "flags_checked": true
+ },
+ "vio-global-champion": {
+  "flags": [
+   "intl-claim-unverifiable",
+   "no-refund-terms"
+  ],
+  "flags_evidence": {
+   "intl-claim-unverifiable": {
+    "url": "https://tintuc.vio.edu.vn/chinh-thuc-ra-mat-san-choi-toan-hoc-quoc-te-vio-global-champion/",
+    "quote": "Học sinh Việt Nam và quốc tế trong độ tuổi từ 6 đến 13"
+   },
+   "no-refund-terms": {
+    "url": "https://tintuc.vio.edu.vn/chinh-sach-bao-hanh-va-hoan-tra-hang/",
+    "quote": "bạn sẽ không được hủy, thay đổi hoặc hoàn tiền trong bất kỳ trường hợp nào"
+   }
+  },
+  "flags_checked": true
+ },
+ "eov-english-olympics-vietnam": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "myts-vietnam": {
+  "flags": [
+   "fee-via-school"
+  ],
+  "flags_evidence": {
+   "fee-via-school": {
+    "url": "https://mathx.vn/tin-tuc/huong-dan-dang-ki-ki-thi-toan-myts-nam-2018.html",
+    "quote": "nhà trường chuyển qua tài khoản cho Ban Tổ chức"
+   }
+  },
+  "flags_checked": true
+ },
+ "aplo-vn": {
+  "flags": [],
+  "flags_evidence": {},
+  "flags_checked": true
+ },
+ "iklc-vn": {
+  "flags": [
+   "personal-bank-account"
+  ],
+  "flags_evidence": {
+   "personal-bank-account": {
+    "url": "https://www.iklc.vn/lephithi",
+    "quote": "NGUYEN HOANG GIANG"
+   }
+  },
+  "flags_checked": true
+ },
+ "hkico-vn": {
+  "flags": [
+   "no-refund-terms",
+   "intl-claim-unverifiable"
+  ],
+  "flags_evidence": {
+   "no-refund-terms": {
+    "url": "https://olympic.fermat.edu.vn/hkimo2026-vqt/",
+    "quote": "Lệ phí sau khi đăng ký sẽ không được hoàn lại."
+   },
+   "intl-claim-unverifiable": {
+    "url": "https://olympic.fermat.edu.vn/hkimo2026-vqt/",
+    "quote": "kỳ thi Toán học quốc tế uy tín, quy tụ đông đảo thí sinh xuất sắc đến từ nhiều quốc gia"
+   }
+  },
+  "flags_checked": true
+ }
+}

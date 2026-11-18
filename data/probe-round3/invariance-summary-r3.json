@@ -1,0 +1,205 @@
+{
+ "raters": [
+  "ag-gemini-3.7-flash-high",
+  "claude-sonnet-5",
+  "glm-5.3-flash"
+ ],
+ "n_records": 20,
+ "n_errors": {
+  "ag-gemini-3.7-flash-high": 0,
+  "claude-sonnet-5": 0,
+  "glm-5.3-flash": 0
+ },
+ "kappa": {
+  "organiser_type": 0.795,
+  "entry_mode": 0.795,
+  "fee_model": 0.93,
+  "jury_published": null,
+  "results_archive": 0.608
+ },
+ "pct_agree": {
+  "organiser_type": 80.0,
+  "entry_mode": 80.0,
+  "fee_model": 95.0,
+  "jury_published": 100.0,
+  "results_archive": 85.0
+ },
+ "kappa_flags_any": 0.88,
+ "numeric": {
+  "award_rate_pct": {
+   "n_pairs_numeric": 9,
+   "pct_within_tol": 100.0,
+   "mean_abs_diff": 1.3,
+   "pairs_both_null": 51,
+   "pairs_one_null": 0
+  },
+  "countries_participating": {
+   "n_pairs_numeric": 24,
+   "pct_within_tol": 100.0,
+   "mean_abs_diff": 0.0,
+   "pairs_both_null": 26,
+   "pairs_one_null": 10
+  }
+ },
+ "tier_kappa": 0.83,
+ "tier_pairwise_pct": {
+  "ag-gemini-3.7-flash-high vs claude-sonnet-5": {
+   "exact": 85.0,
+   "within_1": 85.0
+  },
+  "ag-gemini-3.7-flash-high vs glm-5.3-flash": {
+   "exact": 85.0,
+   "within_1": 85.0
+  },
+  "claude-sonnet-5 vs glm-5.3-flash": {
+   "exact": 90.0,
+   "within_1": 90.0
+  }
+ },
+ "tier_vs_pipeline_pct": {
+  "ag-gemini-3.7-flash-high": {
+   "exact": 65.0,
+   "within_1": 75.0
+  },
+  "claude-sonnet-5": {
+   "exact": 65.0,
+   "within_1": 75.0
+  },
+  "glm-5.3-flash": {
+   "exact": 75.0,
+   "within_1": 85.0
+  }
+ },
+ "per_record_tiers": {
+  "aimo": {
+   "pipeline": "C-",
+   "ag-gemini-3.7-flash-high": "B",
+   "claude-sonnet-5": "B",
+   "glm-5.3-flash": "B"
+  },
+  "apho-physics": {
+   "pipeline": "S",
+   "ag-gemini-3.7-flash-high": "S",
+   "claude-sonnet-5": "S",
+   "glm-5.3-flash": "S"
+  },
+  "asmo-goa": {
+   "pipeline": "C",
+   "ag-gemini-3.7-flash-high": "C",
+   "claude-sonnet-5": "B+",
+   "glm-5.3-flash": "C"
+  },
+  "egmo": {
+   "pipeline": "S",
+   "ag-gemini-3.7-flash-high": "A",
+   "claude-sonnet-5": "A",
+   "glm-5.3-flash": "A"
+  },
+  "genius-olympiad": {
+   "pipeline": "A",
+   "ag-gemini-3.7-flash-high": "C-",
+   "claude-sonnet-5": "B",
+   "glm-5.3-flash": "B"
+  },
+  "hkiso": {
+   "pipeline": "D",
+   "ag-gemini-3.7-flash-high": "D",
+   "claude-sonnet-5": "D",
+   "glm-5.3-flash": "D"
+  },
+  "icho": {
+   "pipeline": "S",
+   "ag-gemini-3.7-flash-high": "A",
+   "claude-sonnet-5": "A",
+   "glm-5.3-flash": "A"
+  },
+  "indian-talent-olympiad": {
+   "pipeline": "D",
+   "ag-gemini-3.7-flash-high": "D",
+   "claude-sonnet-5": "D",
+   "glm-5.3-flash": "D"
+  },
+  "international-brain-bee": {
+   "pipeline": "A",
+   "ag-gemini-3.7-flash-high": "A",
+   "claude-sonnet-5": "A",
+   "glm-5.3-flash": "A"
+  },
+  "itmc": {
+   "pipeline": "D",
+   "ag-gemini-3.7-flash-high": "B-",
+   "claude-sonnet-5": "B-",
+   "glm-5.3-flash": "B-"
+  },
+  "kmo-korea": {
+   "pipeline": "A",
+   "ag-gemini-3.7-flash-high": "A",
+   "claude-sonnet-5": "A",
+   "glm-5.3-flash": "A"
+  },
+  "math-league": {
+   "pipeline": "C-",
+   "ag-gemini-3.7-flash-high": "C-",
+   "claude-sonnet-5": "C-",
+   "glm-5.3-flash": "C-"
+  },
+  "olimpiada-de-mayo": {
+   "pipeline": "A",
+   "ag-gemini-3.7-flash-high": "A",
+   "claude-sonnet-5": "A",
+   "glm-5.3-flash": "A"
+  },
+  "regeneron-sts": {
+   "pipeline": "A",
+   "ag-gemini-3.7-flash-high": "B",
+   "claude-sonnet-5": "B",
+   "glm-5.3-flash": "A"
+  },
+  "sasmo": {
+   "pipeline": "C",
+   "ag-gemini-3.7-flash-high": "C",
+   "claude-sonnet-5": "C",
+   "glm-5.3-flash": "C"
+  },
+  "simoc": {
+   "pipeline": "C-",
+   "ag-gemini-3.7-flash-high": "B",
+   "claude-sonnet-5": "C-",
+   "glm-5.3-flash": "C-"
+  },
+  "steam-ahead": {
+   "pipeline": "C-",
+   "ag-gemini-3.7-flash-high": "C-",
+   "claude-sonnet-5": "C-",
+   "glm-5.3-flash": "C-"
+  },
+  "timo": {
+   "pipeline": "C-",
+   "ag-gemini-3.7-flash-high": "C-",
+   "claude-sonnet-5": "C-",
+   "glm-5.3-flash": "C-"
+  },
+  "tournament-of-towns": {
+   "pipeline": "A",
+   "ag-gemini-3.7-flash-high": "A",
+   "claude-sonnet-5": "A",
+   "glm-5.3-flash": "A"
+  },
+  "usamo-aime-maa": {
+   "pipeline": "A",
+   "ag-gemini-3.7-flash-high": "A",
+   "claude-sonnet-5": "A",
+   "glm-5.3-flash": "A"
+  }
+ },
+ "pass": {
+  "kappa_ge_0.7": {
+   "organiser_type": true,
+   "entry_mode": true,
+   "fee_model": true,
+   "jury_published": true,
+   "results_archive": false
+  },
+  "tier_within1_ge_90": false
+ }
+}

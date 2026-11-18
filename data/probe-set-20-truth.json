@@ -1,0 +1,82 @@
+{
+ "regeneron-sts": {
+  "tier": "A",
+  "risk": 10
+ },
+ "itmc": {
+  "tier": "D",
+  "risk": 54
+ },
+ "indian-talent-olympiad": {
+  "tier": "D",
+  "risk": 47
+ },
+ "aimo": {
+  "tier": "C-",
+  "risk": 46
+ },
+ "simoc": {
+  "tier": "C-",
+  "risk": 46
+ },
+ "genius-olympiad": {
+  "tier": "A",
+  "risk": 19
+ },
+ "olimpiada-de-mayo": {
+  "tier": "A",
+  "risk": 6
+ },
+ "egmo": {
+  "tier": "S",
+  "risk": 6
+ },
+ "sasmo": {
+  "tier": "C",
+  "risk": 63
+ },
+ "asmo-goa": {
+  "tier": "C",
+  "risk": 67
+ },
+ "hkiso": {
+  "tier": "D",
+  "risk": 59
+ },
+ "tournament-of-towns": {
+  "tier": "A",
+  "risk": 6
+ },
+ "usamo-aime-maa": {
+  "tier": "A",
+  "risk": 6
+ },
+ "kmo-korea": {
+  "tier": "A",
+  "risk": 24
+ },
+ "international-brain-bee": {
+  "tier": "A",
+  "risk": 14
+ },
+ "math-league": {
+  "tier": "C-",
+  "risk": 47
+ },
+ "icho": {
+  "tier": "S",
+  "risk": 6
+ },
+ "steam-ahead": {
+  "tier": "C-",
+  "risk": 46
+ },
+ "timo": {
+  "tier": "C-",
+  "risk": 50
+ },
+ "apho-physics": {
+  "tier": "S",
+  "risk": 6
+ }
+}

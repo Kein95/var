@@ -1,0 +1,110 @@
+{
+  "crest-mathematics-olympiad": {
+    "countries_participating": 60,
+    "founded_year": 2018,
+    "source_pop": "https://www.crestolympiads.com/about-us",
+    "claimed": true
+  },
+  "crest-english-olympiad": {
+    "countries_participating": 60,
+    "founded_year": 2018,
+    "source_pop": "https://www.crestolympiads.com/about-us",
+    "claimed": true
+  },
+  "indian-talent-olympiad": {
+    "founded_year": 2013,
+    "source_pop": "https://www.indiantalent.org/about-us",
+    "claimed": true
+  },
+  "humming-bird-olympiad": {
+    "countries_participating": 15,
+    "founded_year": 2010,
+    "source_pop": "https://olympiads.co.in/index/aboutus",
+    "claimed": true
+  },
+  "iymc": {
+    "founded_year": 2018,
+    "source_pop": "https://iymc.info/en/",
+    "claimed": true
+  },
+  "genius-olympiad": {
+    "countries_participating": 79,
+    "founded_year": 2011,
+    "source_pop": "https://geniusolympiad.org/",
+    "claimed": true
+  },
+  "global-olympiad-foundation": {
+    "founded_year": 2014,
+    "source_pop": "https://www.udayaneducation.com/gof.php",
+    "claimed": true
+  },
+  "hippo-english-olympiad": {
+    "countries_participating": 64,
+    "entrants_annual": 83295,
+    "founded_year": 2012,
+    "source_pop": "https://hippo-olympiad.org/about-us/",
+    "claimed": true
+  },
+  "world-scholars-cup": {
+    "countries_participating": 67,
+    "entrants_annual": 50000,
+    "founded_year": 2007,
+    "source_pop": "https://en.wikipedia.org/wiki/World_Scholar%27s_Cup"
+  },
+  "asia-spelling-cup": {
+    "countries_participating": 4,
+    "founded_year": 2013,
+    "A4_years_verified": 5,
+    "source_pop": "https://en.wikipedia.org/wiki/Asia_Spelling_Cup"
+  },
+  "kgl-kangaroo-global-linguistics": {
+    "countries_participating": 40,
+    "entrants_annual": 80000,
+    "source_pop": "https://www.kglcontest.org/",
+    "claimed": true
+  },
+  "hk-young-writers-awards": {
+    "countries_participating": 3,
+    "entrants_annual": 1900,
+    "founded_year": 2010,
+    "source_pop": "https://www.hkywa.com/for_teachers/general-overview/",
+    "claimed": true
+  },
+  "scripps-national-spelling-bee": {
+    "countries_participating": 6,
+    "entrants_annual": 243,
+    "founded_year": 1925,
+    "A4_years_verified": 97,
+    "source_pop": "https://en.wikipedia.org/wiki/Scripps_National_Spelling_Bee"
+  },
+  "immerse-education-essay-competition": {
+    "founded_year": 2020,
+    "source_pop": "https://www.immerse.education/essay-competition/",
+    "claimed": true
+  },
+  "esu-international-public-speaking-competition": {
+    "countries_participating": 50,
+    "entrants_annual": 100000,
+    "founded_year": 1980,
+    "source_pop": "https://www.esuus.org/what-we-do/international-public-speaking-competition/",
+    "claimed": true
+  },
+  "jack-petchey-speak-out-challenge": {
+    "entrants_annual": 30000,
+    "founded_year": 2006,
+    "source_pop": "https://jpspeakoutchallenge.com/about-us/",
+    "claimed": true
+  },
+  "queens-commonwealth-essay-competition": {
+    "countries_participating": 54,
+    "entrants_annual": 53434,
+    "founded_year": 1883,
+    "source_pop": "https://www.royalcwsociety.org/writing-competition"
+  },
+  "first-lego-league": {
+    "countries_participating": 77,
+    "entrants_annual": 650000,
+    "founded_year": 1998,
+    "source_pop": "https://www.firstinspires.org/programs/fll/"
+  }
+}
